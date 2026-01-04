@@ -5,22 +5,22 @@
 ***
 
 ## Rare Items
-***
 
+[](RoNR/wiki/) ◉ 
 ***
 
 ## Legendary Items
-***
 
+[](RoNR/wiki/) ◉ 
 ***
 
 
 ## Boss Items
-***
 
+[](RoNR/wiki/) ◉ 
 ***
 
 ## Consumables
-***
 
+[](RoNR/wiki/) ◉ 
 ***
