@@ -1,0 +1,1 @@
+Increases Endurance by 2 (+2 per stack) and Maximum Stamina by 1% (+1% per stack)
