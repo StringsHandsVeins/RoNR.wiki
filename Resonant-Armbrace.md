@@ -1,1 +1,1 @@
-Raises Attack Power by 5% (+5% per stack) for 10 seconds on Guarded Attack
+Raises Attack Power by 5% (+5% per stack) for 15 seconds on Guarded Attack
