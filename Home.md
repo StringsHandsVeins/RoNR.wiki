@@ -1,5 +1,5 @@
 Welcome to the RoNR wiki!
 
-Items
+[Items](wiki/Items)
 
 misc
