@@ -1,0 +1,1 @@
+Provides 1 (+1 per stack) extra Character Skill charge
