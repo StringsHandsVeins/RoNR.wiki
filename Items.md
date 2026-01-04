@@ -4,23 +4,23 @@
 
 ***
 
-Rare Items
+## Rare Items
 ***
 
 ***
 
-Legendary Items
+## Legendary Items
 ***
 
 ***
 
 
-Boss Items
+## Boss Items
 ***
 
 ***
 
-Consumables
+## Consumables
 ***
 
 ***
