@@ -1,0 +1,1 @@
+Raises Faith by 5 (+5 per stack)
