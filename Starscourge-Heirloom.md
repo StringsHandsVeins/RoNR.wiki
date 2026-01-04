@@ -1,0 +1,1 @@
+Raises Strength by 5 (+5 per stack)
