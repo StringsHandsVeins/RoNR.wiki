@@ -6,21 +6,21 @@
 
 ## Rare Items
 
-[Junias Mace](Junias-Mace) ◉ 
+[Junias Mace](Junias-Mace) ◉ [Infusion](Infusion) ◉  [Luminous Prosthetic](Luminous-Prosthetic) ◉  [Cherished Memory](Cherished-Memory) ◉  [Roaring Furnace](Roaring-Furnace) ◉  [Radagons Scarseal](Radagons-Scarseal) ◉  [Marikas Scarseal](Marikas-Scarseal) ◉  [Dread Claw](Dread-Claw) ◉  [Carian Filigree Crest](Carian-Filigree-Crest) ◉  [Rose Buckler](Rose-Buckler) ◉  [Conductive Hairpin](Conductive-Hairpin) ◉  [Lifeguard Gem](Lifeguard-Gem) ◉  [Blood Fuel](Blood-Fuel) ◉  [Red-Wolfs Glintblades](Red-Wolfs-Glintblades) ◉  [Pests Gland](Pests-Gland) ◉  [Impact Converter](Impact-Converter) ◉  [Sweetrot Nursery](Sweetrot-Nursery) ◉  [Celestial Dial](Celestial-Dial) ◉  [Brittle Shape](Brittle-Shape) ◉  [Stomping Boots](Stomping-Boots) ◉  [Wrathful Psalms](Wrathful-Psalms) ◉  [heretical Tome](Heretical-Tome) ◉  [Soap](Soap) ◉  [Dawn Idol](Dawn-Idol) ◉  [Rabbath's Mortar](Rabbaths-Mortar) ◉  [Warlock's Syringes](Warlocks-Syringes) ◉  [Pyroclastic Idol](Pyroclastic-Idol) ◉  [Shock Lantern](Shock-Lantern) ◉  [Dreaming Homunculus](Dreaming-Homonculus) ◉  [Gravity Plating](Gravity-Plating) ◉  [Warsurgeon's Scalpel](Warsurgeons-Scalpel) ◉  []()
 ***
 
 ## Legendary Items
 
-[](RoNR/wiki/) ◉ 
+[]() ◉  []() ◉  []() ◉  []() ◉  []() ◉  []() ◉  []() ◉  []() ◉  []() ◉ 
 ***
 
 
 ## Boss Items
 
-[](RoNR/wiki/) ◉ 
+[]() ◉  []() ◉  []() ◉  []() ◉ 
 ***
 
 ## Consumables
 
-[](RoNR/wiki/) ◉ 
+[]() ◉  []() ◉  []() ◉  []() ◉  []() ◉ 
 ***
