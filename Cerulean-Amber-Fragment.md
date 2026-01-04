@@ -1,0 +1,1 @@
+Increases Mind by 2 (+2 per stack) and Maximum FP by 1% (+1% per stack)
