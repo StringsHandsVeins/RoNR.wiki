@@ -11,7 +11,7 @@
 
 ## Legendary Items
 
-[]() ◉  []() ◉  []() ◉  []() ◉  []() ◉  []() ◉  []() ◉  []() ◉  []() ◉ 
+[Ghost Lantern](Ghost-Lantern) ◉  [Ruinous Torrent](Ruinous-Torrent) ◉  [Masochist Collar](Masochist-Collar) ◉  [Gravel Stone Flux-Pauldron](Gravelstone-Flux-Pauldron) ◉  [Hungering Ashes](Hungering-Ashes) ◉  [Symbiotic Scorpion](Symbiotic-Scorpion) ◉  [Marred Blade](Marred-Blade) ◉  [Evermore](Evermore) ◉  [Decayed Centipede](Decayed-Centipede) ◉   [Prismatic Cometshard](Prismatic-Cometshard) ◉ [Jar of Wisps](Jar-of-Wisps) ◉  []()
 ***
 
 
