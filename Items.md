@@ -6,7 +6,7 @@
 
 ## Rare Items
 
-[Junias Mace](RoNR/wiki/Junias-Mace) ◉ 
+[Junias Mace](Junias-Mace) ◉ 
 ***
 
 ## Legendary Items
