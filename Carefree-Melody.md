@@ -1,1 +1,0 @@
-Regenerates 1 (+1 per stack) HP every 2 seconds
