@@ -48,7 +48,7 @@
 
 | Item | Effect                                               | Category |
 | --- | --- | --- |
-| Junia's Mace | - | Healing
+| Junia's Mace | Regenerates 20% HP (+20% per stack) over 20 seconds after landing Charged Hits | Healing
 | Infusion | - | Healing
 | Luminous Prosthetic | - | Damage, Utility
 | Cherished Memory | - | Damage
