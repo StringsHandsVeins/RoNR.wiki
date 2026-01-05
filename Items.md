@@ -11,7 +11,7 @@
 | Crusade Insignia | - | Damage
 | Sparkling Concoction | - | Damage
 | Carefree Melody | Regenerates 1 (+1 per stack) HP every 2 seconds | Healing
-| COpaline Odd-tear | - | Utility
+| Opaline Odd-tear | - | Utility
 | Glintfly Larva | - | Utility
 | Hardshell Mites | - | Utility
 | Spirithorn Dagger | - | Utility
@@ -20,7 +20,7 @@
 | Tritip Dagger | - | Damage
 | Heavy Shackle | - | Utility
 | Searstone Whetblade | - | Damage
-| Backup Pouch | - | Utility
+| Backup Pouch | Provides 1 (+1 per stack) extra Character Skill charge | Utility
 | Resonant Armbrace | - | Damage
 | Doubtful Urn | - | Damage
 | Barbed Anklets | - | Utility
