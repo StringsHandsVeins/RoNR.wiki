@@ -47,6 +47,7 @@
 
 
 | Item | Effect                                               | Category |
+| --- | --- | --- |
 | Junia's Mace | - | Healing
 | Infusion | - | Healing
 | Luminous Prosthetic | - | Damage, Utility
