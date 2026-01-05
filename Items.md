@@ -2,9 +2,9 @@
 
 | Item | Effect                                               | Category |
 | --- | --- | --- |
-| Crimson Amber Fragment | - | Healing
-| Viridian Amber Fragment | - | Utility
-| Cerulean Amber Fragment | - | Utility
+| Crimson Amber Fragment | Raises Vigor by 2 (+2 per stack) and Maximum HP by 1% (+1% per stack) | Healing
+| Viridian Amber Fragment | Raises Endurance by 2 (+2 per stack) and Maximum Stamina by 1% (+1% per stack) | Utility
+| Cerulean Amber Fragment | Raises Mind by 2 (+2 per stack) and Maximum FP by 1% (+1% per stack) | Utility
 | Bullgoat Totem | - | Utility
 | Feedback Module | - | Utility
 | Dancer's Hairtie | - | Utility
