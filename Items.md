@@ -34,11 +34,11 @@
 | Scavenger's Talons | - | Utility
 | Seeing Sphere | - | Damage
 | Springloaded Whirlblade | - | Damage
-| Starscourge Heirloom | - | Damage
-| Undefeated Heirloom | - | Damage
-| Stargazer Heirloom | - | Damage
-| Two-Fingers Heirloom | - | Damage
-| Outer God Heirloom | - | Damage
+| Starscourge Heirloom | Raises Strength by 5 (+5 per stack) | Damage
+| Undefeated Heirloom | Raises Dexterity by 5 (+5 per stack) | Damage
+| Stargazer Heirloom | Raises Intelligence by 5 (+5 per stack) | Damage
+| Two-Fingers Heirloom | Raises Faith by 5 (+5 per stack) | Damage
+| Outer God Heirloom | Raises Arcane by 5 (+5 per stack) | Damage
 
 
 ***
