@@ -13,7 +13,7 @@
 | Carefree Melody | Regenerates 1 (+1 per stack) HP every 2 seconds | Healing
 | Opaline Odd-tear | - | Utility
 | Glintfly Larva | - | Utility
-| Hardshell Mites | - | Utility
+| Hardshell Mites | Raise Damage Absorption by 20% (+20% per stack) while Decaying | Utility
 | Spirithorn Dagger | - | Utility
 | Warrior-Jar Shard | - | Damage
 | Shattering Justice | - | Damage
