@@ -21,7 +21,7 @@
 | Heavy Shackle | - | Utility
 | Searstone Whetblade | - | Damage
 | Backup Pouch | Provides 1 (+1 per stack) extra Character Skill charge | Utility
-| Resonant Armbrace | - | Damage
+| Resonant Armbrace | Raises Attack Power by 5% (+5% per stack) for 15 seconds on Guarded Attack | Damage
 | Doubtful Urn | - | Damage
 | Barbed Anklets | - | Utility
 | Spleen Oil | Raises Character Ability Attack Power by 20% (+20% per stack) | Damage
