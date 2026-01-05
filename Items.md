@@ -5,7 +5,7 @@
 | Crimson Amber Fragment | Raises Vigor by 2 (+2 per stack) and Maximum HP by 1% (+1% per stack) | Healing
 | Viridian Amber Fragment | Raises Endurance by 2 (+2 per stack) and Maximum Stamina by 1% (+1% per stack) | Utility
 | Cerulean Amber Fragment | Raises Mind by 2 (+2 per stack) and Maximum FP by 1% (+1% per stack) | Utility
-| Bullgoat Totem | - | Utility
+| Bullgoat Totem | Increases Damage Absorption by 10% (+10% per stack) and Poise by 20% (+20% per stack) for 5 seconds on Two-Handed Hit | Utility
 | Feedback Module | - | Utility
 | Dancer's Hairtie | - | Utility
 | Crusade Insignia | - | Damage
