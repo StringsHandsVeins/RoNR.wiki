@@ -11,7 +11,7 @@
 | Crusade Insignia | Raise Attack Power by 10% (+10% per stack) for 25 seconds on Kill | Damage
 | Sparkling Concoction | - | Damage
 | Carefree Melody | Regenerates 1 (+1 per stack) HP every 2 seconds | Healing
-| Opaline Odd-tear | - | Utility
+| Opaline Odd-tear | Grants a Bubbleshield that absorbs 30% (+30% per stack) damage once. Recharges out of Danger | Utility
 | Glintfly Larva | - | Utility
 | Hardshell Mites | Raise Damage Absorption by 20% (+20% per stack) while Decaying | Utility
 | Spirithorn Dagger | - | Utility
