@@ -10,7 +10,7 @@
 | Dancer's Hairtie | - | Utility
 | Crusade Insignia | - | Damage
 | Sparkling Concoction | - | Damage
-| Carefree Melody | - | Healing
+| Carefree Melody | Regenerates 1 (+1 per stack) HP every 2 seconds | Healing
 | COpaline Odd-tear | - | Utility
 | Glintfly Larva | - | Utility
 | Hardshell Mites | - | Utility
