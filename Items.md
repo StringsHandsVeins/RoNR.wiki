@@ -8,7 +8,7 @@
 | Bullgoat Totem | Increases Damage Absorption by 10% (+10% per stack) and Poise by 20% (+20% per stack) for 5 seconds on Two-Handed Hit | Utility
 | Feedback Module | - | Utility
 | Dancer's Hairtie | - | Utility
-| Crusade Insignia | - | Damage
+| Crusade Insignia | Raise Attack Power by 10% (+10% per stack) for 25 seconds on Kill | Damage
 | Sparkling Concoction | - | Damage
 | Carefree Melody | Regenerates 1 (+1 per stack) HP every 2 seconds | Healing
 | Opaline Odd-tear | - | Utility
