@@ -72,7 +72,7 @@
 | Heretical Tome | - | Damage
 | Soap | - | Damage, Utility
 | Dawn Idol | - | Healing
-| Rabbath's Mortar | - | Damage
+| Rabbath's Mortar | 5% Chance to fire a Missile on Hit | Damage
 | Warlock's Syringes | - | Utility
 | Pyroclastic Idol | - | Damage
 | Shock Lantern | - | Damage
