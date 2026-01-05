@@ -17,7 +17,7 @@
 
 ## Boss Items
 
-[]() ◉  []() ◉  []() ◉  []() ◉ 
+[Black Knife](Black-Knife) ◉  [Parrying Dagger](Parrying-Dagger) ◉  [Misericorde](Misericorde) ◉  [Glintstone Kris](Glintstone-Kris) ◉ [Crystal Knife](Crystal-Knife) ◉ [Reduvia](Reduvia) ◉ [Wakizashi](Wakizashi) ◉ [Cinquedea](Cinquedea) ◉ [Erdsteel Dagger](Erdsteel-Dagger) ◉ [Blade of Calling](Blade-of-Calling) ◉ [Ornamental Straight Swords](Ornamental-Straight-Swords) ◉ [Golden Epitaph](Golden-Epitaph) ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ 
 ***
 
 ## Consumables
