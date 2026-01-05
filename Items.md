@@ -3,27 +3,82 @@
 | Item | Effect                                               | Category |
 | --- | --- | --- |
 | Crimson Amber Fragment | - | Healing
-| Crimson Amber Fragment | - | Healing
-| Crimson Amber Fragment | - | Healing
-| Crimson Amber Fragment | - | Healing
-| Crimson Amber Fragment | - | Healing
-| Crimson Amber Fragment | - | Healing
-| Crimson Amber Fragment | - | Healing
-| Crimson Amber Fragment | - | Healing
-| Crimson Amber Fragment | - | Healing
-| Crimson Amber Fragment | - | Healing
-| Crimson Amber Fragment | - | Healing
+| Viridian Amber Fragment | - | Utility
+| Cerulean Amber Fragment | - | Utility
+| Bullgoat Totem | - | Utility
+| Feedback Module | - | Utility
+| Dancer's Hairtie | - | Utility
+| Crusade Insignia | - | Damage
+| Sparkling Concoction | - | Damage
+| Carefree Melody | - | Healing
+| COpaline Odd-tear | - | Utility
+| Glintfly Larva | - | Utility
+| Hardshell Mites | - | Utility
+| Spirithorn Dagger | - | Utility
+| Warrior-Jar Shard | - | Damage
+| Shattering Justice | - | Damage
+| Tritip Dagger | - | Damage
+| Heavy Shackle | - | Utility
+| Searstone Whetblade | - | Damage
+| Backup Pouch | - | Utility
+| Resonant Armbrace | - | Damage
+| Doubtful Urn | - | Damage
+| Barbed Anklets | - | Utility
+| Spleen Oil | - | Damage
+| Training Wheels | - | Utility
+| Stalwart Charm | - | Healing
+| Pressure Gem | - | Utility
+| Crystalline Siphon | - | Utility
+| Vigorous Roots | - | Healing
+| Warbanner | - | Utility
+| Scavenger's Talons | - | Utility
+| Seeing Sphere | - | Damage
+| Springloaded Whirlblade | - | Damage
+| Starscourge Heirloom | - | Damage
+| Undefeated Heirloom | - | Damage
+| Stargazer Heirloom | - | Damage
+| Two-Fingers Heirloom | - | Damage
+| Outer God Heirloom | - | Damage
 
-
-
-
-[Viridian Amber Fragment](Viridian-Amber-Fragment) ◉ [Cerulean Amber Fragment](Cerulean-Amber-Fragment) ◉ [Bullgoat Totem](Bullgoat-Totem) ◉ [Feedback Module](Feedback-Module) ◉ [Dancer's Hairtie](Dancers-Hairtie) ◉ [Crusade Insignia](Crusade-Insignia) ◉ [Sparkling Concoction](Sparkling-Concoction) ◉ [Carefree Melody](Carefree-Melody) ◉ [Opaline Odd-tear](Opaline-Oddtear) ◉ [Glintfly Larva](Glintfly-Larva) ◉ [Hardshell Mites](Hardshell-Mites) ◉ [Spirithorn Dagger](Spirithorn-Dagger) ◉ [Warrior Jar Shard](Warrior-Jar-Shard) ◉ [Shattering Justice](Shattering-Justice) ◉ [Tritip Dagger](Tritip-Dagger) ◉ [Heavy Shackle](Heavy-Shackle) ◉ [Searstone Whetblade](Searstone-Whetblade) ◉ [Backup Pouch](Backup-Pouch) ◉ [Resonant Armbrace](Resonant-Armbrace) ◉ [Doubtful Urn](Doubtful-Urn) ◉ [Barbed Anklets](Barbed-Anklets) ◉ [Spleen Oil](Spleen-Oil) ◉ [Training Wheels](Training-Wheels) ◉ [Stalwart Charm](Stalwart-Charm) ◉ [Pressure Gem](Pressure-Gem) ◉ [Crystalline Siphon](Crystalline-Siphon) ◉ [Vigorous Roots](Vigorous-Roots) ◉ [Warbanner](Warbanner) ◉ [Scavenger's Talons](Scavengers-Talons) ◉ [Seeing Sphere](Seeing-Sphere) ◉ [Springloaded Whirlblade](Springloaded-Whirlblade) ◉ [Starscourge Heirloom](Starscourge-Heirloom) ◉ [Undefeated Heirloom](Undefeated-Heirloom) ◉ [Stargazer Heirloom](Stargazer-Heirloom) ◉ [Two-Finger Heirloom](Two-Finger-Heirloom) ◉ [Outer God Heirloom](Outer-God-Heirloom) 
 
 ***
 
 ## Rare Items
 
-[Junias Mace](Junias-Mace) ◉ [Infusion](Infusion) ◉  [Luminous Prosthetic](Luminous-Prosthetic) ◉  [Cherished Memory](Cherished-Memory) ◉  [Roaring Furnace](Roaring-Furnace) ◉  [Radagons Scarseal](Radagons-Scarseal) ◉  [Marikas Scarseal](Marikas-Scarseal) ◉  [Dread Claw](Dread-Claw) ◉  [Carian Filigree Crest](Carian-Filigree-Crest) ◉  [Rose Buckler](Rose-Buckler) ◉  [Conductive Hairpin](Conductive-Hairpin) ◉  [Lifeguard Gem](Lifeguard-Gem) ◉  [Blood Fuel](Blood-Fuel) ◉  [Red-Wolfs Glintblades](Red-Wolfs-Glintblades) ◉  [Pests Gland](Pests-Gland) ◉  [Impact Converter](Impact-Converter) ◉  [Sweetrot Nursery](Sweetrot-Nursery) ◉  [Celestial Dial](Celestial-Dial) ◉  [Brittle Shape](Brittle-Shape) ◉  [Stomping Boots](Stomping-Boots) ◉  [Wrathful Psalms](Wrathful-Psalms) ◉  [heretical Tome](Heretical-Tome) ◉  [Soap](Soap) ◉  [Dawn Idol](Dawn-Idol) ◉  [Rabbath's Mortar](Rabbaths-Mortar) ◉  [Warlock's Syringes](Warlocks-Syringes) ◉  [Pyroclastic Idol](Pyroclastic-Idol) ◉  [Shock Lantern](Shock-Lantern) ◉  [Dreaming Homunculus](Dreaming-Homonculus) ◉  [Gravity Plating](Gravity-Plating) ◉  [Warsurgeon's Scalpel](Warsurgeons-Scalpel) ◉  []()
+
+| Item | Effect                                               | Category |
+| Junia's Mace | - | Healing
+| Infusion | - | Healing
+| Luminous Prosthetic | - | Damage, Utility
+| Cherished Memory | - | Damage
+| Roaring Furnace | - | Damage, Utility
+| Radagon's Scarseal | - | Damage, Utility
+| Marika's Scarseal | - | Damage, Utility
+| Dread Claw | - | Damage
+| Carian Filigree Crest | - | Damage
+| Rose Buckler | - | Utility
+| Conductive Hairpin | - | Damage
+| Lifeguard Gem | - | Damage
+| Blood Fuel | - | Damage, Utility
+| Red-Wolf's Glintblades | - | Damage
+| Pest's Gland | - | Damage
+| Impact Converter | - | Damage
+| Sweetrot Nursery | - | Damage
+| Celestial Dial | - | Damage
+| Brittle Shape | - | Damage
+| Stomping Boots | - | Damage
+| Wrathful Psalms | - | Damage
+| Heretical Tome | - | Damage
+| Soap | - | Damage, Utility
+| Dawn Idol | - | Healing
+| Rabbath's Mortar | - | Damage
+| Warlock's Syringes | - | Utility
+| Pyroclastic Idol | - | Damage
+| Shock Lantern | - | Damage
+| Dreaming Homunculus | - | Damage, Utility
+| Gravity Plating | - | Damage
+| Warsurgeon's Scalpel | - | Damage
+
 ***
 
 ## Legendary Items
