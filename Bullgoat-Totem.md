@@ -1,1 +1,0 @@
-Increases Damage Absorption by 10% (+10% per stack) and Poise by 20% (+20% per stack) for 5 seconds on Two-Handed Hit
