@@ -1,1 +1,0 @@
-Raise Attack Power by 10% (+10% per stack) for 25 seconds on Kill
