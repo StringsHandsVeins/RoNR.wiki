@@ -1,6 +1,6 @@
 ## Common Items
 
-| Item | Effect                                               | Category |
+| Item | Effect | Category |
 | --- | --- | --- |
 | Crimson Amber Fragment | Raises Vigor by 2 (+2 per stack) and Maximum HP by 1% (+1% per stack) | Healing
 | Viridian Amber Fragment | Raises Endurance by 2 (+2 per stack) and Maximum Stamina by 1% (+1% per stack) | Utility
@@ -46,7 +46,7 @@
 ## Rare Items
 
 
-| Item | Effect                                               | Category |
+| Item | Effect | Category |
 | --- | --- | --- |
 | Junia's Mace | Regenerates 20% HP (+20% per stack) over 20 seconds after landing Charged Hits | Healing
 | Infusion | - | Healing
@@ -84,7 +84,20 @@
 
 ## Legendary Items
 
-[Ghost Lantern](Ghost-Lantern) ◉  [Ruinous Torrent](Ruinous-Torrent) ◉  [Masochist Collar](Masochist-Collar) ◉  [Gravel Stone Flux-Pauldron](Gravelstone-Flux-Pauldron) ◉  [Hungering Ashes](Hungering-Ashes) ◉  [Symbiotic Scorpion](Symbiotic-Scorpion) ◉  [Marred Blade](Marred-Blade) ◉  [Evermore](Evermore) ◉  [Decayed Centipede](Decayed-Centipede) ◉   [Prismatic Cometshard](Prismatic-Cometshard) ◉ [Jar of Wisps](Jar-of-Wisps) ◉  []()
+| Item | Effect | Category |
+| --- | --- | --- |
+| Gleeful Ghost-Lantern | - | Damage
+| Ruinous Torrent | - | Damage
+| Masochist Collar | - | Damage
+| Gravelstone Flux-Pauldron | - | Damage, Utility
+| Hungering Ashes | - | Damage
+| Symbiotic Scorpion | Lower Enemy Defenses by 1% (+1% per stack) on Hit | Damage
+| Marred Blade | Executes Enemies with less than 10% Health remaining | Damage
+| Evermore | - | -
+| Decayed Centipede | Poison causes Rot buildup, Rot causes Poison buildup | Damage
+| Prismatic Cometshard | Cycles through various Weapon buffs | Damage
+| Charged Glintflies | Periodically unleashes Glintflies that attack targets with ice-lightning | Damage
+ 
 ***
 
 
@@ -93,11 +106,63 @@
 | Item | Ash of War | Passive Effect | Damage | Damage Correction | Category | Roll Weight 
 | --- | --- | --- | --- | --- | --- | --- 
 | Black Knife | Blade of Death | Assassin's Prowess | - | - | Assassin | 10 (Any), 90 (Duchess)
+| Parrying Dagger | Buckler Parry | 
+| Miséricorde | Impaling Thrust 
+| Glintstone Kris
+| Crystal Knife
+| Reduvia
+| Wakizashi
+| Cinquedea
+| Erdsteel Dagger
+| Blade of Calling
+| ---
+| Ornamental Straight Swords
+| Golden Epitaph
+| Nox Flowing Sword
+| Sword of Night and Flame 
+| Carian Knight's Sword
+| Sword of St. Trina
+| Coded Sword
+| Warhawk's Talons
+| ---
+| Inseparable Sword
+| Iron Greatsword
+| Redmane Knight's Sword
+| Leyndell Knight's Sword
+| Flamberge
+| Ordovis' Greatsword
+| Alabaster Lord's Greatsword
+| Banished Knight's Greatsword
+| Dark Moon Greatsword
+| Sacred Relic Sword
+| Helphen's Steeple
+| Blasphemous Blade
+| Marais Executioner's Sword
+| Sword of Milos
+| Golden Order Greatsword
+| Claymore
+| Death's Poker
+| Gargoyle's Black Blade
+| ---
+| Royal Greatsword
+| Zweihander
+| Starscourge Greatswords
+| Ruin's Greatsword
+| Grafted Blade
+| Troll Knight's Sword
+| ---
+| Cleanrot Knight's Sword
+| Rogier's Rapier
+| Antspur Rapier
+| Frozen Needle
+| Bloody Helice
+| Godskin Stitcher
+| Great Epée
+| Dragon King's Cragblade
+| 
  
-[Black Knife](Black-Knife) ◉  [Parrying Dagger](Parrying-Dagger) ◉  [Misericorde](Misericorde) ◉  [Glintstone Kris](Glintstone-Kris) ◉ [Crystal Knife](Crystal-Knife) ◉ [Reduvia](Reduvia) ◉ [Wakizashi](Wakizashi) ◉ [Cinquedea](Cinquedea) ◉ [Erdsteel Dagger](Erdsteel-Dagger) ◉ [Blade of Calling](Blade-of-Calling) ◉ [Ornamental Straight Swords](Ornamental-Straight-Swords) ◉ [Golden Epitaph](Golden-Epitaph) ◉ [Nox Flowing Sword](Nox-Flowing-Sword) ◉ [Inseparable Sword](Inseparable-Sword) ◉ [Sword of Night and Flame](Sword-of-Night-and-Flame) ◉ [Carian Knight's Sword](Carian-Knights-Sword) ◉ [Sword of St.Trina](Sword-of-St.Trina) ◉ [Coded Sword](Coded-Sword) ◉ [Warhawks Talon](Warhawks-Talons) ◉ [Forked Sword](Forked-Sword) ◉ [Iron Greatsword](Iron-Greatsword) ◉ [Redmane Knights Sword](Redmane-Knights-Sword) ◉ [Leyndell Knights Sword](Leyndell-Knights-Sword) ◉ [Royal Greatsword](Royal-Greatsword) ◉ [Flamberge](Flamberge) ◉ [Ordovi's Sword](Ordovis-Sword) ◉ [Alabaster Lords Sword](Alabaster-Lords-Sword) ◉ [Banished Knights Sword](Banished-Knights-Sword) ◉ [Dark Moon Greatsword](Dark-Moon-Greatsword) ◉ [Sacred Relic Sword](Sacred-Relic-Sword) ◉ [Helphens Steeple](Helphens-Steeple) ◉ [Blasphemous Blade](Blasphemous-Blade) ◉ [Marais Executioner Sword](Marais-Executioner-Sword) ◉ [Sword of Milos](Sword-of-Milos) ◉ [Golden Order Greatsword](Golden-Order-Greatsword) ◉ [Claymore](Claymore) ◉ [Deaths Poker](Deaths-Poker) ◉ [Gargoyles Black Blade](Gargoyles-Black-Blade) ◉ [Greatsword](Greatsword) ◉ [Watchdogs Sword](Watchdogs-Sword) ◉ [Malikeths Black Blade](Malikeths-Black-Blade) ◉ [Zweihander](Zweihander) ◉ [Starscourge Greatswords](Starscourge-Greatswords) ◉ [Ruins Greatsword](Ruins-Greatsword) ◉ [Grafted Blade](Grafted-Blade) ◉ [Troll-Knight Sword](Troll-Knights-Sword) ◉ [Cleanrot Sword](Cleanrot-Sword) ◉ [Rogiers Rapier](Rogiers-Rapier) ◉ [Antspur Rapier](Antspur-Rapier) ◉ [Frozen Needle](Frozen-Needle) ◉ [Bloody Helice](Bloody-Helice) ◉ [Godskin Sticher](Godskin-Stitcher) ◉ [Great Epee](Great-Eepe) ◉ [Dragon Kings Cragblade](Dragon-Kings-Cragblade) ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ []() ◉ 
-***
 
 ## Consumables
 
-[]() ◉  []() ◉  []() ◉  []() ◉  []() ◉ 
+
 ***
