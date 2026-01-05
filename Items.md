@@ -24,7 +24,7 @@
 | Resonant Armbrace | - | Damage
 | Doubtful Urn | - | Damage
 | Barbed Anklets | - | Utility
-| Spleen Oil | - | Damage
+| Spleen Oil | Raises Character Ability Attack Power by 20% (+20% per stack) | Damage
 | Training Wheels | - | Utility
 | Stalwart Charm | - | Healing
 | Pressure Gem | - | Utility
