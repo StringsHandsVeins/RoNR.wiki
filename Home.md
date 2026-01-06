@@ -1,5 +1,4 @@
 Welcome to the RoNR wiki!
 
-[Items](wiki/Items)
-
-misc
+## [Items](wiki/Items)
+---
