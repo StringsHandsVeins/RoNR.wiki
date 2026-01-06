@@ -105,7 +105,7 @@
 
 | Item | Ash of War | Passive Effect | Damage | Damage Correction | Category | Roll Weight 
 | --- | --- | --- | --- | --- | --- | --- 
-| Black Knife | Blade of Death | Assassin's Prowess | - | - | Assassin | 10 (Any),  90 (Duchess)
+| Black Knife | Blade of Death | Assassin's Prowess | - | - | Assassin | 10 (Any),\  90 (Duchess)
 | Parrying Dagger | Buckler Parry | 
 | Miséricorde | Impaling Thrust 
 | Glintstone Kris
