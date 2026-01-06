@@ -9,9 +9,9 @@
 | Feedback Module | - | Utility
 | Dancer's Hairtie | Regenerate 15% (+15% per stack) Stamina on Charged Hit | Utility
 | Crusade Insignia | Raise Attack Power by 10% (+10% per stack) for 25 seconds on Kill | Damage
-| Sparkling Concoction | Raises Elemental Damage by 5%[^spoction] | Damage
+| Sparkling Concoction | Raises Elemental Damage by 5% | Damage
 | Carefree Melody | Regenerates 1 (+1 per stack) HP every 2 seconds | Healing
-| Opaline Odd-tear | Grants a Bubbleshield that absorbs 30% (+30% per stack) damage once. Recharges out of Danger[^Opal] | Utility
+| Opaline Odd-tear | Grants a Bubbleshield that absorbs 30% (+30% per stack) damage once. Recharges out of Danger[(!)](#opalnote) | Utility
 | Glintfly Larva | Regenerates (+ per stack) every seconds while decaying | Utility
 | Hardshell Mites | Raise Damage Absorption by 20% (+20% per stack) while decaying | Utility
 | Spirithorn Dagger | Thrown Items restore (+ per stack) FP on Hit | Utility
@@ -41,10 +41,10 @@
 | Outer God Heirloom | Raises Arcane by 5 (+5 per stack) | Damage
 
 [^spoction] currently +10% elemental damage -5% physical damage
-[^Opal] 'Out of Danger' Condition only triggers after taking a Hit. Poising through Hits does not put you in danger.
+[^Opal] 
 [^treels] plans: grant's a shield when guard-broken
 [^scalons] non-stacking, will either be a relic or class or weapon effect probably.
-
+<a name=opalnote><\a> Note: 'Out of Danger' Condition only triggers after taking a Hit. Poising through Hits does not put you in danger.
 
 ***
 
