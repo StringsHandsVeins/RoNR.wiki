@@ -49,16 +49,16 @@
 | Item | Effect | Category |
 | --- | --- | --- |
 | Junia's Mace | Regenerates 20% HP (+20% per stack) over 20 seconds after landing Charged Hits | Healing
-| Infusion | - | Healing
+| Infusion | While in Combat, gain 1% Maximum HP on Kill. Bonus HP is lost on Death. | Healing
 | Luminous Prosthetic | - | Damage, Utility
 | Cherished Memory | - | Damage
 | Roaring Furnace | - | Damage, Utility
 | Radagon's Scarseal | - | Damage, Utility
 | Marika's Scarseal | - | Damage, Utility
-| Dread Claw | - | Damage
+| Dread Claw | 5% Chance on Hit to summon Magma that ignites enemies | Damage
 | Carian Filigree Crest | - | Damage
-| Rose Buckler | - | Utility
-| Conductive Hairpin | - | Damage
+| Rose Buckler | Gain 30% (+30% per stack) Damage Absorption while sprinting | Utility
+| Conductive Hairpin | Call down 1 (+1 per stack) Lightning Strike every 2 seconds in a 15 meter radius when your Ultimate Art is charged | Damage
 | Lifeguard Gem | - | Damage
 | Blood Fuel | - | Damage, Utility
 | Red-Wolf's Glintblades | - | Damage
