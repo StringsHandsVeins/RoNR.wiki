@@ -41,16 +41,6 @@
 | Outer God Heirloom | Raises Arcane by 5 (+5 per stack) | Damage
 
 
-<a name=opalnote><\a> Note: 'Out of Danger' Condition only triggers after taking a Hit. Poising through Hits does not put you in danger.  
-
-<a name=treelnote><\a> Note: plans: grant's a shield when guard-broken  
-
-<a name=scalonnote><\a> Note: non-stacking, will either be a relic or class or weapon effect probably. Also relic weapon discovery effects overwrite this item  
-
-<a name=spoctionnote><\a> Note: currently +10% elemental damage -5% physical damage
-
-
-
 ***
 
 ## Rare Items
@@ -176,3 +166,16 @@
 
 
 ***
+
+
+<a name=opalnote><\a> Opaline Oddtear  
+ Note: 'Out of Danger' Condition only triggers after taking a Hit. Poising through Hits does not put you in danger.  
+
+<a name=treelnote><\a> Training Wheels  
+Note: plans: grant's a shield when guard-broken  
+
+<a name=scalonnote><\a> Scavenger's Talons  
+Note: non-stacking, will either be a relic or class or weapon effect probably. Also relic weapon discovery effects overwrite this item  
+
+<a name=spoctionnote><\a> Sparkling Concoction  
+ Note: currently +10% elemental damage -5% physical damage
