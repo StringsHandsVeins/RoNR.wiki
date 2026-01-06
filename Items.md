@@ -7,31 +7,31 @@
 | Cerulean Amber Fragment | Raises Mind by 2 (+2 per stack) and Maximum FP by 1% (+1% per stack) | Utility
 | Bullgoat Totem | Increases Damage Absorption by 10% (+10% per stack) and Poise by 20% (+20% per stack) for 5 seconds on Two-Handed Hit | Utility
 | Feedback Module | - | Utility
-| Dancer's Hairtie | - | Utility
+| Dancer's Hairtie | Regenerate 15% (+15% per stack) Stamina on Charged Hit | Utility
 | Crusade Insignia | Raise Attack Power by 10% (+10% per stack) for 25 seconds on Kill | Damage
-| Sparkling Concoction | - | Damage
+| Sparkling Concoction | Raises Elemental Damage by 5% [^1] | Damage
 | Carefree Melody | Regenerates 1 (+1 per stack) HP every 2 seconds | Healing
-| Opaline Odd-tear | Grants a Bubbleshield that absorbs 30% (+30% per stack) damage once. Recharges out of Danger | Utility
-| Glintfly Larva | - | Utility
-| Hardshell Mites | Raise Damage Absorption by 20% (+20% per stack) while Decaying | Utility
-| Spirithorn Dagger | - | Utility
-| Warrior-Jar Shard | - | Damage
-| Shattering Justice | - | Damage
-| Tritip Dagger | - | Damage
-| Heavy Shackle | - | Utility
-| Searstone Whetblade | - | Damage
+| Opaline Odd-tear | Grants a Bubbleshield that absorbs 30% (+30% per stack) damage once. Recharges out of Danger [^2] | Utility
+| Glintfly Larva | Regenerates (+ per stack) every seconds while decaying | Utility
+| Hardshell Mites | Raise Damage Absorption by 20% (+20% per stack) while decaying | Utility
+| Spirithorn Dagger | Thrown Items restore (+ per stack) FP on Hit | Utility
+| Warrior-Jar Shard | Raises Weapon Art Damage by 20% (+20% per stack) | Damage
+| Shattering Justice | Raises Stance and Guard Damage by 20% (+20% per stack) | Damage
+| Tritip Dagger | Inflicts 5 (+5 per stack) Bleed on Hit | Damage
+| Heavy Shackle | Increases Guard Stability and Repel Power by | Utility
+| Searstone Whetblade | Raises Fire and Physical Damage by 2% (+2% per stack) | Damage
 | Backup Pouch | Provides 1 (+1 per stack) extra Character Skill charge | Utility
 | Resonant Armbrace | Raises Attack Power by 5% (+5% per stack) for 15 seconds on Guarded Attack | Damage
-| Doubtful Urn | - | Damage
-| Barbed Anklets | - | Utility
+| Doubtful Urn | Raises Attack power by 10% (+10% per stack), but inflicts Madness on Hit | Damage
+| Barbed Anklets | Drains HP and regenerates Stamina while sprinting and under 20% stamina | Utility
 | Spleen Oil | Raises Character Ability Attack Power by 20% (+20% per stack) | Damage
-| Training Wheels | - | Utility
-| Stalwart Charm | - | Healing
-| Pressure Gem | - | Utility
-| Crystalline Siphon | - | Utility
-| Vigorous Roots | - | Healing
-| Warbanner | - | Utility
-| Scavenger's Talons | - | Utility
+| Training Wheels | Raises Damage Negation and Poise when guard-broken [^3] | Utility
+| Stalwart Charm | Regenerates HP and Stamina in the Night Rain | Healing
+| Pressure Gem | Charged Spells restore (+ per stack) FP over seconds | Utility
+| Crystalline Siphon | At full Health, regenerates (+ per stack) FP | Utility
+| Vigorous Roots | Regenerates (+ per stack) HP while walking or standing | Healing
+| Warbanner | Raises Damage Absorption and Stamina Recovery on Ultimate Art Activation | Utility
+| Scavenger's Talons | Adds Consumables to the Passive Item Loot Pool [^] | Utility
 | Seeing Sphere | - | Damage
 | Springloaded Whirlblade | - | Damage
 | Starscourge Heirloom | Raises Strength by 5 (+5 per stack) | Damage
