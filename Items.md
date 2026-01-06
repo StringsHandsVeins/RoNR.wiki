@@ -9,9 +9,9 @@
 | Feedback Module | - | Utility
 | Dancer's Hairtie | Regenerate 15% (+15% per stack) Stamina on Charged Hit | Utility
 | Crusade Insignia | Raise Attack Power by 10% (+10% per stack) for 25 seconds on Kill | Damage
-| Sparkling Concoction | Raises Elemental Damage by 5% [^spoction] | Damage
+| Sparkling Concoction | Raises Elemental Damage by 5%[^spoction] | Damage
 | Carefree Melody | Regenerates 1 (+1 per stack) HP every 2 seconds | Healing
-| Opaline Odd-tear | Grants a Bubbleshield that absorbs 30% (+30% per stack) damage once. Recharges out of Danger [^2] | Utility
+| Opaline Odd-tear | Grants a Bubbleshield that absorbs 30% (+30% per stack) damage once. Recharges out of Danger[^Opal] | Utility
 | Glintfly Larva | Regenerates (+ per stack) every seconds while decaying | Utility
 | Hardshell Mites | Raise Damage Absorption by 20% (+20% per stack) while decaying | Utility
 | Spirithorn Dagger | Thrown Items restore (+ per stack) FP on Hit | Utility
@@ -25,13 +25,13 @@
 | Doubtful Urn | Raises Attack power by 10% (+10% per stack), but inflicts Madness on Hit | Damage
 | Barbed Anklets | Drains HP and regenerates Stamina while sprinting and under 20% stamina | Utility
 | Spleen Oil | Raises Character Ability Attack Power by 20% (+20% per stack) | Damage
-| Training Wheels | Raises Damage Negation and Poise when guard-broken [^treels] | Utility
+| Training Wheels | Raises Damage Negation and Poise when guard-broken[^treels] | Utility
 | Stalwart Charm | Regenerates HP and Stamina in the Night Rain | Healing
 | Pressure Gem | Charged Spells restore (+ per stack) FP over seconds | Utility
 | Crystalline Siphon | At full Health, regenerates (+ per stack) FP | Utility
 | Vigorous Roots | Regenerates (+ per stack) HP while walking or standing | Healing
 | Warbanner | Raises Damage Absorption and Stamina Recovery on Ultimate Art Activation | Utility
-| Scavenger's Talons | Adds Consumables to the Passive Item Loot Pool [^scalons] | Utility
+| Scavenger's Talons | Adds Consumables to the Passive Item Loot Pool[^scalons] | Utility
 | Seeing Sphere | - | Damage
 | Springloaded Whirlblade | - | Damage
 | Starscourge Heirloom | Raises Strength by 5 (+5 per stack) | Damage
@@ -41,6 +41,7 @@
 | Outer God Heirloom | Raises Arcane by 5 (+5 per stack) | Damage
 
 [^spoction] currently +10% elemental damage -5% physical damage
+[^Opal] 'Out of Danger' Condition only triggers after taking a Hit. Poising through Hits does not put you in danger.
 [^treels] plans: grant's a shield when guard-broken
 [^scalons] non-stacking, will either be a relic or class or weapon effect probably.
 
