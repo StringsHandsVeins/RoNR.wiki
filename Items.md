@@ -6,7 +6,7 @@
 | Viridian Amber Fragment | Raises Endurance by 2 (+2 per stack) and Maximum Stamina by 1% (+1% per stack) | Utility
 | Cerulean Amber Fragment | Raises Mind by 2 (+2 per stack) and Maximum FP by 1% (+1% per stack) | Utility
 | Bullgoat Totem | Increases Damage Absorption and Poise by 20% (+20% per stack) for 5 seconds on Two-Handed Hit | Utility
-| Feedback Module | - | Utility
+| Feedback Module | Charged Mana Abilites restore FP | Utility
 | Dancer's Hairtie | Regenerate 15% (+15% per stack) Stamina on Charged Hit | Utility
 | Crusade Insignia | Raise Attack Power by 10% (+10% per stack) for 25 seconds on Kill | Damage
 | Sparkling Concoction | Raises Elemental Damage by 5%[( ! )](#spoctionnote) | Damage
