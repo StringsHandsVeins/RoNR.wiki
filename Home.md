@@ -6,5 +6,6 @@ Welcome to the RoNR wiki!
 
 ## Nightfarer Changes
 
+## [Loot Distribution](Loot-Distribution)
 
 ---
