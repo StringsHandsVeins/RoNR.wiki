@@ -39,6 +39,7 @@
 | Stargazer Heirloom | Raises Intelligence by 5 (+5 per stack) | Damage
 | Two-Fingers Heirloom | Raises Faith by 5 (+5 per stack) | Damage
 | Outer God Heirloom | Raises Arcane by 5 (+5 per stack) | Damage
+| Roar Medallion | Raises Roar & Breath Attack Power by 20% (+20% per stack) | Damage
 
 
 ***
@@ -50,35 +51,35 @@
 | --- | --- | --- |
 | Junia's Mace | Regenerates 20% HP (+20% per stack) over 20 seconds after landing Charged Hits | Healing
 | Infusion | While in Combat, gain 1% Maximum HP on Kill. Bonus HP is lost on Death. | Healing
-| Luminous Prosthetic | - | Damage, Utility
-| Cherished Memory | - | Damage
-| Roaring Furnace | - | Damage, Utility
-| Radagon's Scarseal | - | Damage, Utility
-| Marika's Scarseal | - | Damage, Utility
+| Luminous Prosthetic | Reduces Character Skill Cooldown by 20% (+20% per stack) | Damage, Utility
+| Cherished Memory | Summons a Spectral Knight on Final Chain Hit | Damage
+| Roaring Furnace | Passively regenerates Ultimate Art Gauge | Damage, Utility
+| Radagon's Scarseal | Raises Vigor, Endurance, Strength and Dexterity by 5 (+5 per stack) | Damage, Utility
+| Marika's Scarseal | Raises Mind, Intelligence, Faith, and Arcane by 5 (+5 per stack) | Damage, Utility
 | Dread Claw | 5% Chance on Hit to summon Magma that ignites enemies | Damage
 | Carian Filigree Crest | - | Damage
 | Rose Buckler | Gain 30% (+30% per stack) Damage Absorption while sprinting | Utility
 | Conductive Hairpin | Call down 1 (+1 per stack) Lightning Strike every 2 seconds in a 15 meter radius when your Ultimate Art is charged | Damage
-| Lifeguard Gem | - | Damage
-| Blood Fuel | - | Damage, Utility
-| Red-Wolf's Glintblades | - | Damage
-| Pest's Gland | - | Damage
-| Impact Converter | - | Damage
-| Sweetrot Nursery | - | Damage
-| Celestial Dial | - | Damage
-| Brittle Shape | - | Damage
-| Stomping Boots | - | Damage
-| Wrathful Psalms | - | Damage
-| Heretical Tome | - | Damage
-| Soap | - | Damage, Utility
-| Dawn Idol | - | Healing
+| Lifeguard Gem | Erupts with Holy Wrath when guard-broken | Damage
+| Blood Fuel | Increases Ult Gain for 30 seconds after Critical Hit | Damage, Utility
+| Red-Wolf's Glintblades | Summons Magical Glintblades while sprinting | Damage
+| Pest's Gland | Fires sticky threads when exposed to decay | Damage
+| Impact Converter | Hammers, Greathammers & Colossal Weapons cause an explosion on Charged, Final Chain and Guard-Counter Hits | Damage
+| Sweetrot Nursery | Produces 1 (+1 per stack) swarm of Blood-flies every 15 seconds while decaying | Damage
+| Celestial Dial | Channels Star-Rain on Critical Hit | Damage
+| Brittle Shape | + 200% (+200% per stack) Damage and -50% (-50% per stack) Maximum HP | Damage
+| Stomping Boots | Falling to <50% Stamina while Guarding Attacks releases a Shockwave | Damage
+| Wrathful Psalms | Armament Ignites on Hit for 20 seconds after Guarding Attack | Damage
+| Heretical Tome | Fires 1 (+1 per stack) Frenzied Burst when struck by Madness | Damage
+| Soap | Cleanses Ailments every 30 seconds while decaying. On Activation, produces 20 (+20 per stack) magical bubbles that seek out targets | Damage, Utility
+| Dawn Idol | Periodically Regenerates HP for Self and Allies | Healing
 | Rabbath's Mortar | 5% Chance to fire a Missile on Hit | Damage
-| Warlock's Syringes | - | Utility
-| Pyroclastic Idol | - | Damage
-| Shock Lantern | - | Damage
-| Dreaming Homunculus | - | Damage, Utility
-| Gravity Plating | - | Damage
-| Warsurgeon's Scalpel | - | Damage
+| Warlock's Syringes | Reduces FP Consumption after Critical Hit | Utility
+| Pyroclastic Idol | Chance to raise Pillars of Flame when taking Attacks | Damage
+| Shock Lantern | Repeated Hits enchant Armament with increasing Fire Damage | Damage
+| Dreaming Homunculus | Raises Defenses and Attack Power when struck by Madness | Damage, Utility
+| Gravity Plating | Chance to cause a Gravity Wave activating Cragblade for 40 (+40 per stack) added physical and stance Damage on taking Attacks  | Damage
+| Warsurgeon's Scalpel | Inflict 40 (+40 per stack) Bleed for 30 seconds after Critical Hit | Damage
 
 ***
 
@@ -88,12 +89,12 @@
 | --- | --- | --- |
 | Gleeful Ghost-Lantern | - | Damage
 | Ruinous Torrent | - | Damage
-| Masochist Collar | - | Damage
-| Gravelstone Flux-Pauldron | - | Damage, Utility
-| Hungering Ashes | - | Damage
+| Masochist Collar | Gain 33% (+33% per stack) at 75%, 50% and 25% HP | Damage
+| Gravelstone Flux-Pauldron | Receive Ancient Dragon Blessing when falling below 55% HP | Damage, Utility
+| Hungering Ashes | Enchant Armament with God-Slaying Flames on Dual-Wield Hit | Damage
 | Symbiotic Scorpion | Lower Enemy Defenses by 1% (+1% per stack) on Hit | Damage
 | Marred Blade | Executes Enemies with less than 10% Health remaining | Damage
-| Evermore | - | -
+| Evermore | Unlocks Additional Effects on various passive items | Damage
 | Decayed Centipede | Poison causes Rot buildup, Rot causes Poison buildup | Damage
 | Prismatic Cometshard | Cycles through various Weapon buffs | Damage
 | Charged Glintflies | Periodically unleashes Glintflies that attack targets with ice-lightning | Damage
