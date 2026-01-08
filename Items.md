@@ -169,14 +169,14 @@
 ***
 
 
-<a name=opalnote><\a> Opaline Oddtear  
+<a name=opalnote>Opaline Oddtear<\a>  
  Note: 'Out of Danger' Condition only triggers after taking a Hit. Poising through Hits does not put you in danger.  
 
-<a name=treelnote><\a> Training Wheels  
+<a name=treelnote>Training Wheels<\a>  
 Note: plans: grant's a shield when guard-broken  
 
-<a name=scalonnote><\a> Scavenger's Talons  
+<a name=scalonnote>Scavenger's Talons<\a>  
 Note: non-stacking, will either be a relic or class or weapon effect probably. Also relic weapon discovery effects overwrite this item  
 
-<a name=spoctionnote><\a> Sparkling Concoction  
+<a name=spoctionnote>Sparkling Concoction<\a>  
  Note: currently +10% elemental damage -5% physical damage
