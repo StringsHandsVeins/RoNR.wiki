@@ -2,10 +2,10 @@ Welcome to the RoNR wiki!
 
 ## [Items](wiki/Items)
 
-## Loot distribution
+## [Loot Distribution](Loot-Distribution)
 
 ## Nightfarer Changes
 
-## [Loot Distribution](Loot-Distribution)
+
 
 ---
