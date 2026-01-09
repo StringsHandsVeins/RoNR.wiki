@@ -50,7 +50,7 @@
 | Item | Effect | Category |
 | --- | --- | --- |
 | Junia's Mace | Regenerates 20% HP (+20% per stack) over 20 seconds after landing Charged Hits | Healing
-| Infusion | While in Combat, gain 1% Maximum HP on Kill. Bonus HP is lost on Death. | Healing
+| Infusion | While in Combat, gain 0.1% (+0.1% per stack) Maximum HP on Kill. Bonus HP is lost on Death. | Healing
 | Luminous Prosthetic | Reduces Character Skill Cooldown by 20% (+20% per stack) | Damage, Utility
 | Cherished Memory | Summons a Spectral Knight on Final Chain Hit | Damage
 | Roaring Furnace | Passively regenerates Ultimate Art Gauge | Damage, Utility
