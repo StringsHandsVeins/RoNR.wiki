@@ -30,8 +30,9 @@
 | Pressure Gem | Charged Spells restore (+ per stack) FP over seconds | Utility
 | Crystalline Siphon | At full Health, regenerates (+ per stack) FP | Utility
 | Vigorous Roots | Regenerates (+ per stack) HP while walking or standing | Healing
-| Warbanner | Raises Damage Absorption and Stamina Recovery on Ultimate Art Activation | Utility
+| Warbanner | Raises Stamina Recovery by 1 (+1 per stack) for self activates War Cry and raises Damage Negation for self and allies upon expending Ultimate Art. Activating Warbanner also activates Warbanner on nearby allies. | Utility
 | Scavenger's Talons | Adds Consumables to the Passive Item Loot Pool[( ! )](#scalonnote) | Utility
+| Hearty Meal | Healing Flask regenerates additional HP and activates Barbaric Roar | Damage, Healing
 | Seeing Sphere | - | Damage
 | Springloaded Whirlblade | - | Damage
 | Starscourge Heirloom | Raises Strength by 5 (+5 per stack) | Damage
