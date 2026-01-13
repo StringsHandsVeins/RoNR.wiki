@@ -16,7 +16,7 @@ Slot 3 (50%): Rare Item (90%) or Legendary Item (10%)
 
 Bosses drop Boss Reward  
 Slot 1 (100%): Rare Item  
-Slot 2 (100%): Rare Item (80%) or Boss Item (20%)  
+Slot 2 (100%): Rare Item (50%) or Boss Item (50%)  
 
 Altars, Bow and Staff Racks drop Small Item Rewards
 
