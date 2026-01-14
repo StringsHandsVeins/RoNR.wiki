@@ -179,19 +179,23 @@
 
 # Necromancer Weapons
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
 | Death's Poker | Ghostflame Ignition | Spirit Kindling
 | Helphen's Steeple | Ruinous Ghostflame | 
 
 # Black-Blade Weapons
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
 | Gargoyle's Black Blade | Corpse-Wax Cutter | 
 
 # St. Trina Weapons
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
 | Sword of St. Trina | Mists of Slumber | 
 
 # Elemer Weapons
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
 | Marais Executioner's Sword | Eochaid's Dancing Blade | Power of House Marais | - | - | Wylder, Guardian
 | Briar Greatshield | No Skill | (Retaliate with a Burst of Thorns when guarding Attacks) | - | - | Guardian
 
