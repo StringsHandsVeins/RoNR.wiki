@@ -1,31 +1,31 @@
 | Item | Ash of War | Passive Effect | Damage | Damage Correction | Category | Roll Weight 
 | --- | --- | --- | --- | --- | --- | --- 
-| Black Knife | Blade of Death | Assassin's Prowess | - | - | Assassin | 10(Any),  90(Duchess)
-| Parrying Dagger | Buckler Parry | Fencer's Cut
-| Miséricorde | Impaling Thrust | Warsurgeon's Mercy
-| Glintstone Kris | Glintstone Dart |
-| Crystal Knife | Glintstone Pebble |
-| Reduvia | Reduvia Blood-Blade |
-| Wakizashi | Quickstep |
-| Cinquedea | Thunder Bolt | Bestial Vitality
+| Black Knife | Blade of Death | Assassin's Prowess (Critical Hits Regenerate and Cloak Self) | - | - | Assassin | 10(Any),  90(Duchess)
+| Parrying Dagger | Buckler Parry | Crowd Pleaser (Critical Hits earn Runes)
+| Miséricorde | Impaling Thrust | Warsurgeon's Mercy (Critical Hits inflict Blood Loss)
+| Glintstone Kris | Glintstone Dart | Witch's Ambition ()
+| Crystal Knife | Glintstone Pebble | 
+| Reduvia | Reduvia Blood-Blade | 
+| Wakizashi | Quickstep | 
+| Cinquedea | Thunder Bolt | Bestial Vitality (Slowly Regenerates HP)
 | Erdsteel Dagger | Flame of the Redmanes* | Perfumer's Craft
 | Blade of Calling | Blade of Gold | 
 | ---
-| Ornamental Straight Swords | Golden Tempering
+| Ornamental Straight Swords | Golden Tempering | 
 | Golden Epitaph | Last Rites | 
-| Nox Flowing Sword | Flowing Form (Sword) |
-| Sword of Night and Flame | Night and Flame Stance | 
+| Nox Flowing Sword | Flowing Form (Sword) | 
+| Sword of Night and Flame | Night and Flame Stance | Power of Night and Flame |
 | Carian Knight's Sword | Carian Grandeur | 
 | Sword of St. Trina | Mists of Slumber | 
 | Coded Sword | Unblockable Blade |
 | Warhawk's Talons | Storm Blade | 
 | ---
-| Inseparable Sword | Sacred Blade |
+| Inseparable Sword | Sacred Blade | 
 | Iron Greatsword | Stamp-Sweep* | 
 | Redmane Knight's Sword | Lion's Claw |
-| Leyndell Knight's Sword | Lightning Slash |
-| Flamberge | Flaming Strike | 
-| Ordovis' Greatsword | Ordovis Vortex | 
+| Leyndell Knight's Sword | Lightning Slash | 
+| Flamberge | Flaming Strike | Witch Slayer (Raise Attack Power after taking Magic Damage)
+
 | Alabaster Lord's Greatsword | Alabaster Lord's Repulsion |
 | Banished Knight's Greatsword | Storm Blade* | 
 | Dark Moon Greatsword | Moonlight Greatsword | Power of the Dark Moon
@@ -55,5 +55,11 @@
 | Godskin Stitcher | Repeating Thrust | 
 | Great Epée | Glintblade Phalanx | 
 | Dragon King's Cragblade | Thundercloud Form | 
-| 
+
+# Crucible Weapons
+| Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer
+| --- |
+| Ordovis' Greatsword | Ordovis Vortex | - 
+| Crucible Hornshield | Shield Bash | Crucible Retaliation (Raise Poise and Cast Speed on Guarding Attacks) | - | - | Executor, Guardian |
+| Siluiria's Tree | Siluria's Woe | - 
  
