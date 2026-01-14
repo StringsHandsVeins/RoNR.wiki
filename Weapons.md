@@ -57,8 +57,8 @@
 | Dragon King's Cragblade | Thundercloud Form | 
 
 # Crucible Weapons
-| Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer
-| --- |
+| Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
 | Ordovis' Greatsword | Ordovis Vortex | - 
 | Crucible Hornshield | Shield Bash | Crucible Retaliation (Raise Poise and Cast Speed on Guarding Attacks) | - | - | Executor, Guardian |
 | Siluiria's Tree | Siluria's Woe | - 
