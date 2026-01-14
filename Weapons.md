@@ -1,6 +1,6 @@
 | Item | Ash of War | Passive Effect | Damage | Damage Correction | Category | Roll Weight 
 | --- | --- | --- | --- | --- | --- | --- 
-| Black Knife | Blade of Death | Assassin's Prowess (Critical Hits Regenerate and Cloak Self) | - | - | Assassin | 10(Any),  90(Duchess)
+
 | Parrying Dagger | Buckler Parry | Crowd Pleaser (Critical Hits earn Runes)
 | Miséricorde | Impaling Thrust | Warsurgeon's Mercy (Critical Hits inflict Blood Loss)
 | Glintstone Kris | Glintstone Dart | Witch's Ambition ()
@@ -56,10 +56,84 @@
 | Great Epée | Glintblade Phalanx | 
 | Dragon King's Cragblade | Thundercloud Form | 
 
+
+# Untied Weapons
+| Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
+
 # Crucible Weapons
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Ordovis' Greatsword | Ordovis Vortex | - 
 | Crucible Hornshield | Shield Bash | Crucible Retaliation (Raise Poise and Cast Speed on Guarding Attacks) | - | - | Executor, Guardian |
 | Siluiria's Tree | Siluria's Woe | - 
+
+# Assassin Weapons
+| Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
+| Black Knife | Blade of Death | Assassin's Prowess (Critical Hits Regenerate and Cloak Self) | - | - | Duchess, Any
+
+
+# Ancestral Weapons
+| Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
  
+
+# Redmane Weapons
+| Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
+
+
+# Godskin Weapons
+| Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
+
+
+# Fellgod Weapons
+| Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
+
+
+# Starbeast Weapons
+| Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
+
+
+# Volcano Weapons
+| Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
+
+
+# Decay Weapons
+| Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
+
+
+# Duelist Weapons
+| Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
+
+
+# Crystallean Weapons
+| Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
+
+
+# Communion Weapons
+| Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
+
+
+# AncientDragon Weapons
+| Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
+
+
+# GoldenOrder Weapons
+| Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
+
+
+# Misbegotten Weapons
+| Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
