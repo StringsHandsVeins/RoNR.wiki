@@ -10,25 +10,35 @@
 | Wakizashi | Quickstep | 
 
 
-# Crucible Weapons
+# Crucible Weapons  
+_Crucible Knight Ordovis, Crucible Knight Siluria, Golden Hippopotamus_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Ordovis' Greatsword | Ordovis Vortex | - 
 | Crucible Hornshield | Shield Bash | Crucible Retaliation (Raise Poise and Cast Speed on Guarding Attacks) | - | - | Executor, Guardian |
 | Siluiria's Tree | Siluria's Woe | - 
+| Axe of Godfrey | 
 
 # Assassin Weapons
+_Black Knife Assassin_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Black Knife | Blade of Death | Assassin's Prowess (Critical Hits Regenerate and Cloak Self) | - | - | Duchess, Any
+| Staff of Loss | - |
+| Raptor Talons | Raptor of the Mists | 
 
 
 # Ancestral Weapons
+_Ancestor Spirit_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
+| Jawbone Axe
+| Horn Bow
+| 
  
 
 # Redmane Weapons
+_Redmane Knights_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Redmane Knight's Sword | Lion's Claw |
@@ -37,27 +47,49 @@
 
 
 # Godskin Weapons
+_Godskin Noble, Godskin Apostle_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Godskin Stitcher | Repeating Thrust | 
 | Godslayer Greatsword | The Queen's Black Flames | Ambition's Fires (Charge Attacks produce Black Flames) |
+| Godskin Peeler
+| Celebrant Ribrake
+| Celebrant Cleaver
+| Celebrant Skull
+| Godslayer Seal
 
 
 # Fellgod Weapons
+_Fire Monk, Fire Prelate, Flame Chariots_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
+| Flame Mace
+| Flame Blade
+| Giant Seal
+| Giant's Red Braid
+| Thorned Whip
+| Inferno Crozier
 
 
 # Starbeast Weapons
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Alabaster Lord's Greatsword | Alabaster Lord's Repulsion |
+| Onyx Lord Sword
+| Wing of Astel
+| Fallingstar Beast Jaw
+| Bastard's Stars
+| Meteorite Staff
+
 
 
 # Volcano Weapons
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Blasphemous Blade | Taker's Flames | Power of the Blasphemous
+| Gelmir Staff
+| Magma Blade
+| 
 
 
 # Decay Weapons
@@ -65,33 +97,50 @@
 | --- | --- | --- | --- | --- | --- |
 | Antspur Rapier | Poison-Moth Flight | 
 | Cleanrot Knight's Sword | 
+| Serpentbone Blade
 
 
 # Duelist Weapons
+_Duelist, Elder Lion_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
+| Duelist Hammer
+| Duelist Axe
+| Coil Shield
 
 
 # Crystallean Weapons
+_Crystal Alliance, Crystalleans_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Crystal Knife | Glintstone Pebble | 
+| Crystal Staff
+| Crystal Spear
 
 
 # Communion Weapons
+_Lesser Dragon, Ice Mountain Dragon, Magmawyrm_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
+| Eleonora's Poleblade
+| Communion Seal
+| Magmawyrm Scalesword
+| 
 
 
 # AncientDragon Weapons
+_Draconic Tree Sentinel, Ancient Dragon_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Dragon King's Cragblade | Thundercloud Form | 
 | Leyndell Knight's Sword | Lightning Slash | - | - | - | Wylder
-
+| Bolt of Gransax
+| Grave Stone Seal
+|
 
 
 # GoldenOrder Weapons
+_Tree Sentinel, Tree Avatar, Tree Spirit_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Blade of Calling | Blade of Gold | - | - | - | Duchess
@@ -101,6 +150,7 @@
 
 
 # Misbegotten Weapons
+_Leonine Misbegotten_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Iron Greatsword | Stamp-Sweep* | 
@@ -110,43 +160,51 @@
 
 
 # Academy Weapons
+_Red Wolf_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Glintstone Kris | Glintstone Dart | Witch's Ambition ()
 
 # Dynasty Weapons
+_Sanguine Noble, Lord of Blood_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Reduvia | Reduvia Blood-Blade | 
 | Bloody Helice | Dynasty's Finesse | 
 
 # Beastman Weapons
+_Farum Azula Beastmen_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Cinquedea | Thunder Bolt | Bestial Vitality (Slowly Regenerates HP)
 
 
 # Perfumer Weapons
+_Miranda Blossom, Depraved Perfumer, Perfumer_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Erdsteel Dagger | Flame of the Redmanes* | Perfumer's Craft
 
 
 # Omen Weapons
+_Omen, Night's Cavalry, Morgott, Lord of Blood_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Sword of Milos | Shriek of Milos | 
 
 # Graveguard Weapons
+_Grave Watchdogs_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 
 # Deathbed Weapons
+_Death Knights, Large Wormface_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Golden Epitaph | Last Rites | 
 
 # Carian Weapons
+_Royal Carian Knight_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Royal Greatsword | Wolf's Assault | Shadow's Loyalty
@@ -157,33 +215,50 @@
 | Dark Moon Greatsword | Moonlight Greatsword | Power of the Dark Moon
 
 # Nox Weapons
+_Nox Swordstress, Nox Monk, Nox Nightmaiden_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Nox Flowing Sword | Flowing Form (Sword) | 
 
+
+# Dragonkin Weapons
+_Dragonkin Soldier_
+| Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
+| Dragonscale Blade
+| Dragon Halberd 
+
+
 # Zamor Weapons
+_Ancient Hero of Zamor_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Frozen Needle | Parry | 
 
 # Grafter Weapons
+_Grafted Scion, Grafted Monarch_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Ornamental Straight Swords | Golden Tempering | 
+| Axe of Godrick
+| Grafted Dragon
 
 # Stormlord Weapons
+_Nameless King, Banished Knight (Red Eyes), Outland Commander_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Warhawk's Talons | Storm Blade | 
 | Banished Knight's Greatsword | Storm Blade* | 
 
 # Necromancer Weapons
+_Death Rite Bird, Tibia Mariner_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Death's Poker | Ghostflame Ignition | Spirit Kindling
 | Helphen's Steeple | Ruinous Ghostflame | 
 
 # Black-Blade Weapons
+_Black Blade Kindred_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Gargoyle's Black Blade | Corpse-Wax Cutter | 
@@ -194,10 +269,17 @@
 | Sword of St. Trina | Mists of Slumber | 
 
 # Elemer Weapons
+_Elemer of the Briars_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Marais Executioner's Sword | Eochaid's Dancing Blade | Power of House Marais | - | - | Wylder, Guardian
 | Briar Greatshield | No Skill | (Retaliate with a Burst of Thorns when guarding Attacks) | - | - | Guardian
+
+# Oracle Weapons
+_Oracle Envoys_
+| Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
+
 
 
 
