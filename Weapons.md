@@ -281,5 +281,11 @@ _Oracle Envoys_
 | --- | --- | --- | --- | --- | --- |
 
 
+# Smithscript Weapons
+_Guardian Golem_
+| Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
+
+
 
 
