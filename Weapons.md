@@ -5,8 +5,8 @@
 _Lordsworn Knight, Artorias, Dancer of the Boreal Valley_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Parrying Dagger | Buckler Parry | Crowd Pleaser (Critical Hits earn Runes)
-| Miséricorde | Impaling Thrust | Warsurgeon's Mercy (Critical Hits inflict Blood Loss)
+| Parrying Dagger | Buckler Parry | Crowd Pleaser (Critical Hits earn Runes) | - | - | Duchess
+| Miséricorde | Impaling Thrust | Warsurgeon's Mercy (Critical Hits inflict Blood Loss) | - | - | Duchess
 | Zweihander | Charge Forth | --- | --- | --- | Wylder |
 | Claymore | Giant Hunt | --- | --- | --- | Wylder |
 | Great Epée | Glintblade Phalanx | --- | --- | --- | Guardian |
