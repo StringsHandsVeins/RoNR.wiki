@@ -6,10 +6,26 @@
 | --- | --- | --- | --- | --- | --- |
 | Parrying Dagger | Buckler Parry | Crowd Pleaser (Critical Hits earn Runes)
 | Miséricorde | Impaling Thrust | Warsurgeon's Mercy (Critical Hits inflict Blood Loss)
-| Zweihander | Charge Forth | 
-| Great Epée | Glintblade Phalanx | 
-| Claymore | Giant Hunt | 
-| Wakizashi | Quickstep | 
+| Zweihander | Charge Forth | --- | --- | --- | Wylder |
+| Claymore | Giant Hunt | --- | --- | --- | Wylder |
+| Great Epée | Glintblade Phalanx | --- | --- | --- | Guardian |
+| Scavenger's Sword | --- | --- | --- | --- | Executor |
+| Dismounter | --- | --- | --- | --- | Wylder |
+| Moonveil | --- | --- | --- | --- | Recluse |
+| Twinned Knight's Swords | --- | --- | --- | --- | Duchess |
+| Scythe | --- | --- | --- | --- | Revenant |
+| Petal Whip | --- | --- | --- | --- | Duchess |
+| Spiked Caestus | --- | --- | --- | --- | Raider |
+| Star Fist | --- | --- | --- | --- | Raider |
+| Katar | --- | --- | --- | --- | Executor |
+| Hook Claws | --- | --- | --- | --- | Undertaker, Raider |
+| Buckler | --- | --- | --- | --- | Wylder |
+| Lordsworn Shield | --- | --- | --- | --- | Guardian |
+| Astrologer Staff | --- | --- | --- | --- | Duchess, Recluse |
+| Pulley Bow | --- | --- | --- | --- | Ironeye |
+| Hand Ballista | --- | --- | --- | --- | Raider |
+| Chainlink Flail | --- | --- | --- | --- | Undertaker |
+| Estoc | --- | --- | --- | --- | Scholar |
 
 
 # Crucible Weapons  
@@ -60,34 +76,34 @@ _Godskin Noble, Godskin Apostle_
 | --- | --- | --- | --- | --- | --- |
 | Godskin Stitcher | Repeating Thrust | 
 | Godslayer Greatsword | The Queen's Black Flames | Ambition's Fires (Charge Attacks produce Black Flames) |
-| Godskin Peeler
-| Celebrant Ribrake
-| Celebrant Cleaver
-| Celebrant Skull
-| Godslayer Seal
+| Godskin Peeler --- | --- | --- | --- | --- |
+| Celebrant Ribrake --- | --- | --- | --- | --- |
+| Celebrant Cleaver --- | --- | --- | --- | --- |
+| Celebrant Skull --- | --- | --- | --- | --- |
+| Godslayer Seal --- | --- | --- | --- | --- |
 
 
 # Fellgod Weapons
 _Fire Monk, Fire Prelate, Flame Chariots_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Flame Mace
-| Flame Blade
-| Giant Seal
-| Giant's Red Braid
-| Thorned Whip
-| Inferno Crozier
+| Flame Mace | --- | --- | --- | --- | --- |
+| Flame Blade | --- | --- | --- | --- | --- |
+| Giant Seal | --- | --- | --- | --- | --- |
+| Giant's Red Braid --- | --- | --- | --- | --- |
+| Thorned Whip | --- | --- | --- | --- | --- |
+| Inferno Crozier | --- | --- | --- | --- | --- |
 
 
 # Starbeast Weapons
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Alabaster Lord's Greatsword | Alabaster Lord's Repulsion |
-| Onyx Lord Sword
-| Wing of Astel
-| Fallingstar Beast Jaw
-| Bastard's Stars
-| Meteorite Staff
+| Onyx Lord Sword | --- | --- | --- | --- | --- |
+| Wing of Astel | --- | --- | --- | --- | --- |
+| Fallingstar Beast Jaw | --- | --- | --- | --- | --- |
+| Bastard's Stars | --- | --- | --- | --- | --- |
+| Meteorite Staff | --- | --- | --- | --- | --- |
 
 
 
@@ -95,8 +111,8 @@ _Fire Monk, Fire Prelate, Flame Chariots_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Blasphemous Blade | Taker's Flames | Power of the Blasphemous
-| Gelmir Staff
-| Magma Blade
+| Gelmir Staff | --- | --- | --- | --- | --- |
+| Magma Blade | --- | --- | --- | --- | --- |
 | Black Bow | --- | --- | --- | --- | --- |
 | --- | --- | --- | --- | --- | --- |
 
@@ -105,36 +121,36 @@ _Fire Monk, Fire Prelate, Flame Chariots_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Antspur Rapier | Poison-Moth Flight | 
-| Cleanrot Knight's Sword | 
-| Serpentbone Blade
+| Cleanrot Knight's Sword | --- | --- | --- | --- | --- |
+| Serpentbone Blade | --- | --- | --- | --- | --- |
 
 
 # Duelist Weapons
 _Duelist, Elder Lion_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Duelist Hammer
-| Duelist Axe
-| Coil Shield
+| Duelist Hammer | --- | --- | --- | --- | --- |
+| Duelist Axe | --- | --- | --- | --- | --- |
+| Coil Shield | --- | --- | --- | --- | --- |
 
 
 # Crystallean Weapons
 _Crystal Alliance, Crystalleans_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Crystal Knife | Glintstone Pebble | 
-| Crystal Staff
-| Crystal Spear
+| Crystal Knife | --- | --- | --- | --- | --- |
+| Crystal Staff | --- | --- | --- | --- | --- |
+| Crystal Spear | --- | --- | --- | --- | --- |
 
 
 # Communion Weapons
 _Lesser Dragon, Ice Mountain Dragon, Magmawyrm_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Eleonora's Poleblade
-| Communion Seal
-| Magmawyrm Scalesword
-| 
+| Eleonora's Poleblade | --- | --- | --- | --- | --- |
+| Communion Seal | --- | --- | --- | --- | --- |
+| Magmawyrm Scalesword | --- | --- | --- | --- | --- |
+
 
 
 # AncientDragon Weapons
@@ -143,8 +159,8 @@ _Draconic Tree Sentinel, Ancient Dragon_
 | --- | --- | --- | --- | --- | --- |
 | Dragon King's Cragblade | Thundercloud Form | 
 | Leyndell Knight's Sword | Lightning Slash | - | - | - | Wylder
-| Bolt of Gransax
-| Grave Stone Seal
+| Bolt of Gransax | --- | --- | --- | --- | --- |
+| Grave Stone Seal | --- | --- | --- | --- | --- |
 |
 
 
