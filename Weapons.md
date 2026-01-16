@@ -1,4 +1,5 @@
-!Weapon passives are still WIP!
+! Weapon passives are still WIP
+! Loot distribution does not yet match in-game distribution
 
 # Untied Weapons
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
@@ -17,25 +18,29 @@ _Crucible Knight Ordovis, Crucible Knight Siluria, Golden Hippopotamus_
 | --- | --- | --- | --- | --- | --- |
 | Ordovis' Greatsword | Ordovis Vortex | - 
 | Crucible Hornshield | Shield Bash | Crucible Retaliation (Raise Poise and Cast Speed on Guarding Attacks) | - | - | Executor, Guardian |
-| Siluiria's Tree | Siluria's Woe | - 
-| Axe of Godfrey | 
+| Siluiria's Tree | Siluria's Woe | --- | --- | --- | Guardian, Executor |
+| Axe of Godfrey | --- | --- | --- | --- | Raider |
+| Great Turtle Shell | Barricade Shield | (Faster Stamina Recovery Speed) | --- | --- | Guardian |
+| Crucible Seal | None | (Improved Poise while Casting) | --- | --- | Any, Executor, Recluse |
 
 # Assassin Weapons
 _Black Knife Assassin_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Black Knife | Blade of Death | Assassin's Prowess (Critical Hits Regenerate and Cloak Self) | - | - | Duchess, Any
-| Staff of Loss | - |
-| Raptor Talons | Raptor of the Mists | 
+| Staff of Loss | None | --- | --- | --- | Recluse, Duchess |
+| Raptor Talons | Raptor of the Mists | --- | --- | --- | Any |
+| Black-Key Crossbow | Burred Bolts (Rot Mist when Aiming) | --- | --- | --- | Ironeye |
 
 
 # Ancestral Weapons
 _Ancestor Spirit_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Jawbone Axe
-| Horn Bow
-| 
+| Jawbone Axe | --- | --- | --- | --- | Undertaker |
+| Horn Bow | --- | --- | --- | --- | Ironeye |
+| Winged Greathorn | --- | --- | --- | --- | Raider |
+| Spiralhorn Shield | --- | --- | --- | --- | Wylder |
  
 
 # Redmane Weapons
@@ -44,7 +49,9 @@ _Redmane Knights_
 | --- | --- | --- | --- | --- | --- |
 | Redmane Knight's Sword | Lion's Claw |
 | Starscourge Greatswords | Starcaller Cry | Power of the Starscourge
-| Flamberge | Flaming Strike | Witch Slayer (Raise Attack Power after taking Magic Damage)
+| Flamberge | Flaming Strike | Witch Slayer (Raise Attack Power after taking Magic Damage) | --- | --- | Wylder 
+| Redmane Soldier Sword | --- | --- | --- | --- | Scholar |
+| Lion Greatbow | --- | --- | --- | --- | --- |
 
 
 # Godskin Weapons
@@ -90,7 +97,8 @@ _Fire Monk, Fire Prelate, Flame Chariots_
 | Blasphemous Blade | Taker's Flames | Power of the Blasphemous
 | Gelmir Staff
 | Magma Blade
-| 
+| Black Bow | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- |
 
 
 # Decay Weapons
@@ -225,22 +233,28 @@ _Royal Carian Knight_
 _Nox Swordstress, Nox Monk, Nox Nightmaiden_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Nox Flowing Sword | Flowing Form (Sword) | 
+| Nox Flowing Sword | Flowing Form (Sword) | --- | --- | --- | Any |
+| Nox Flowing Hammer | Flowing Form (Hammer) | --- | --- | --- | Any |
+| Urumi | Endure | --- | --- | --- | Any |
+
+
 
 
 # Dragonkin Weapons
 _Dragonkin Soldier_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Dragonscale Blade
-| Dragon Halberd 
+| Dragonscale Blade --- | --- | --- | --- | Any |
+| Dragon Halberd --- | --- | --- | --- | Any |
 
 
 # Zamor Weapons
 _Ancient Hero of Zamor_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Frozen Needle | Parry | 
+| Frozen Needle | Parry | --- | --- | --- | Scholar, Duchess |
+| Zamor Curved Sword | --- | --- | --- | --- | Undertaker, Recluse, Duchess, Wylder |
+| Snowy Crone Staff | --- | --- | --- | --- | Recluse, Duchess |
 
 # Grafter Weapons
 _Grafted Scion, Grafted Monarch_
