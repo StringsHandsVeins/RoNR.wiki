@@ -2,6 +2,7 @@
 ! Loot distribution does not yet match in-game distribution
 
 # Untied Weapons
+_Lordsworn Knight, Artorias, Dancer of the Boreal Valley_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Parrying Dagger | Buckler Parry | Crowd Pleaser (Critical Hits earn Runes)
@@ -27,7 +28,6 @@
 | Chainlink Flail | --- | --- | --- | --- | Undertaker |
 | Estoc | --- | --- | --- | --- | Scholar |
 
-
 # Crucible Weapons  
 _Crucible Knight Ordovis, Crucible Knight Siluria, Golden Hippopotamus_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
@@ -48,74 +48,66 @@ _Black Knife Assassin_
 | Raptor Talons | Raptor of the Mists | --- | --- | --- | Any |
 | Black-Key Crossbow | Burred Bolts (Rot Mist when Aiming) | --- | --- | --- | Ironeye |
 
-
 # Ancestral Weapons
 _Ancestor Spirit_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Jawbone Axe | --- | --- | --- | --- | Undertaker |
-| Horn Bow | --- | --- | --- | --- | Ironeye |
-| Winged Greathorn | --- | --- | --- | --- | Raider |
-| Spiralhorn Shield | --- | --- | --- | --- | Wylder |
+| Jawbone Axe | Double Slash | --- | --- | --- | Undertaker |
+| Horn Bow | Mighty Shot | --- | --- | --- | Ironeye |
+| Winged Greathorn | Soul Stifler | --- | --- | --- | Raider |
+| Spiralhorn Shield | Parry | --- | --- | --- | Wylder |
  
-
 # Redmane Weapons
 _Redmane Knights_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Redmane Knight's Sword | Lion's Claw |
-| Starscourge Greatswords | Starcaller Cry | Power of the Starscourge
+| Redmane Knight's Sword | Lion's Claw | --- | --- | --- | --- |
+| Starscourge Greatswords | Starcaller Cry | Power of the Starscourge | --- | --- | --- |
 | Flamberge | Flaming Strike | Witch Slayer (Raise Attack Power after taking Magic Damage) | --- | --- | Wylder 
-| Redmane Soldier Sword | --- | --- | --- | --- | Scholar |
-| Lion Greatbow | --- | --- | --- | --- | --- |
-
+| Redmane Soldier Sword | Flaming Strike | --- | --- | --- | Scholar |
+| Lion Greatbow | Rain of Radahn | --- | --- | --- | --- |
 
 # Godskin Weapons
 _Godskin Noble, Godskin Apostle_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Godskin Stitcher | Repeating Thrust | 
-| Godslayer Greatsword | The Queen's Black Flames | Ambition's Fires (Charge Attacks produce Black Flames) |
-| Godskin Peeler --- | --- | --- | --- | --- |
-| Celebrant Ribrake --- | --- | --- | --- | --- |
-| Celebrant Cleaver --- | --- | --- | --- | --- |
-| Celebrant Skull --- | --- | --- | --- | --- |
-| Godslayer Seal --- | --- | --- | --- | --- |
-
+| Godskin Stitcher | Repeating Thrust | --- | --- | --- | Guardian
+| Godslayer Greatsword | The Queen's Black Flames | Ambition's Fires (Charge Attacks produce Black Flames) | --- | --- | Wylder |
+| Godskin Peeler | --- | --- | --- | --- | Any |
+| Celebrant Ribrake --- | --- | --- | --- | Revenant |
+| Celebrant Cleaver --- | --- | --- | --- | Undertaker |
+| Celebrant Skull --- | --- | --- | --- | Raider |
+| Godslayer Seal --- | --- | --- | --- | Recluse |
 
 # Fellgod Weapons
 _Fire Monk, Fire Prelate, Flame Chariots_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Flame Mace | --- | --- | --- | --- | --- |
-| Flame Blade | --- | --- | --- | --- | --- |
-| Giant Seal | --- | --- | --- | --- | --- |
-| Giant's Red Braid --- | --- | --- | --- | --- |
-| Thorned Whip | --- | --- | --- | --- | --- |
-| Inferno Crozier | --- | --- | --- | --- | --- |
-
+| Flame Mace | --- | --- | --- | --- | Undertaker |
+| Flame Blade | --- | --- | --- | --- | Revenant, Wylder |
+| Giant Seal | --- | --- | --- | --- | Recluse |
+| Giant's Red Braid --- | --- | --- | --- | Duchess |
+| Thorned Whip | --- | --- | --- | --- | Undertaker |
+| Inferno Crozier | --- | --- | --- | --- | Raider |
 
 # Starbeast Weapons
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Alabaster Lord's Greatsword | Alabaster Lord's Repulsion |
-| Onyx Lord Sword | --- | --- | --- | --- | --- |
-| Wing of Astel | --- | --- | --- | --- | --- |
-| Fallingstar Beast Jaw | --- | --- | --- | --- | --- |
-| Bastard's Stars | --- | --- | --- | --- | --- |
-| Meteorite Staff | --- | --- | --- | --- | --- |
-
-
+| Onyx Lord Sword | --- | --- | --- | --- | Executor |
+| Wing of Astel | Nebula (Wing) | Power of the Lightless Void | --- | --- | Scholar. Recluse |
+| Fallingstar Beast Jaw | --- | --- | --- | --- | Raider, Guardian |
+| Bastard's Stars | Nebula (Stars) | Power of the Lightless Void | --- | --- | Recluse |
+| Meteorite Staff | --- | --- | --- | --- | Recluse, Duchess |
 
 # Volcano Weapons
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Blasphemous Blade | Taker's Flames | Power of the Blasphemous
-| Gelmir Staff | --- | --- | --- | --- | --- |
-| Magma Blade | --- | --- | --- | --- | --- |
-| Black Bow | --- | --- | --- | --- | --- |
-| --- | --- | --- | --- | --- | --- |
-
+| Blasphemous Blade | Taker's Flames | Power of the Blasphemous | --- | --- | --- |
+| Gelmir Staff | --- | --- | --- | --- | Recluse, Duchess |
+| Magma Blade | Sea of Magma | (Charged Attacks produce Magma) | --- | --- | --- |
+| Black Bow | Barrage | (Add Fire to Weapon) | --- | --- | --- |
+| Ringed Finger | Claw Flick | --- | --- | --- | Undertaker |
 
 # Decay Weapons
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
@@ -123,7 +115,11 @@ _Fire Monk, Fire Prelate, Flame Chariots_
 | Antspur Rapier | Poison-Moth Flight | 
 | Cleanrot Knight's Sword | --- | --- | --- | --- | --- |
 | Serpentbone Blade | --- | --- | --- | --- | --- |
-
+| Serpent Bow | Barrage | --- | --- | --- | Ironeye |
+| Hand of Malenia | --- | --- | --- | --- | --- |
+| Pest's Glaive | --- | --- | --- | --- | --- |
+| Ant's Skullplate | --- | --- | --- | --- | --- |
+| Scorpion's Stinger | --- | --- | --- | --- | --- |
 
 # Duelist Weapons
 _Duelist, Elder Lion_
@@ -133,25 +129,22 @@ _Duelist, Elder Lion_
 | Duelist Axe | --- | --- | --- | --- | --- |
 | Coil Shield | --- | --- | --- | --- | --- |
 
-
 # Crystallean Weapons
 _Crystal Alliance, Crystalleans_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Crystal Knife | --- | --- | --- | --- | --- |
-| Crystal Staff | --- | --- | --- | --- | --- |
-| Crystal Spear | --- | --- | --- | --- | --- |
-
+| Crystal Knife | --- | --- | --- | --- | Duchess |
+| Crystal Staff | --- | --- | --- | --- | Any |
+| Crystal Spear | --- | --- | --- | --- | Guardian |
 
 # Communion Weapons
 _Lesser Dragon, Ice Mountain Dragon, Magmawyrm_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Eleonora's Poleblade | --- | --- | --- | --- | --- |
-| Communion Seal | --- | --- | --- | --- | --- |
-| Magmawyrm Scalesword | --- | --- | --- | --- | --- |
-
-
+| Eleonora's Poleblade | Bloodflame Dance | --- | --- | --- | Any |
+| Communion Seal | None | --- | --- | --- | Executor, Undertaker, Recluse |
+| Magmawyrm Scalesword | --- | --- | --- | --- | Wylder |
+| Nagakiba | Piercing Fang | --- | --- | --- | --- |
 
 # AncientDragon Weapons
 _Draconic Tree Sentinel, Ancient Dragon_
@@ -159,10 +152,10 @@ _Draconic Tree Sentinel, Ancient Dragon_
 | --- | --- | --- | --- | --- | --- |
 | Dragon King's Cragblade | Thundercloud Form | 
 | Leyndell Knight's Sword | Lightning Slash | - | - | - | Wylder
-| Bolt of Gransax | --- | --- | --- | --- | --- |
+| Bolt of Gransax | --- | --- | --- | --- | Ironeye, Guardian |
 | Grave Stone Seal | --- | --- | --- | --- | --- |
-|
-
+| Dragon Greatclaw | --- | --- | --- | --- | Raider, Guardian |
+| Dragonclaw shield | --- | --- | --- | --- | Guardian |
 
 # GoldenOrder Weapons
 _Tree Sentinel, Tree Avatar, Tree Spirit_
@@ -173,7 +166,6 @@ _Tree Sentinel, Tree Avatar, Tree Spirit_
 | Coded Sword | Unblockable Blade | - | - | - | Scholar 
 | Sacred Relic Sword | Wave of Gold | Power of the Greater Will | - | - | Revenant
 
-
 # Misbegotten Weapons
 _Leonine Misbegotten_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
@@ -182,7 +174,6 @@ _Leonine Misbegotten_
 | Grafted Blade | Oath of Vengeance | Power of Vengeance
 | Ruin's Greatsword | Wave of Destruction | Power of Destruction
 | Golden Order Greatsword | Establish Order | Power of the Golden Order
-
 
 # Academy Weapons
 _Red Wolf_
@@ -202,14 +193,20 @@ _Farum Azula Beastmen_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Cinquedea | Thunder Bolt | Bestial Vitality (Slowly Regenerates HP)
+| Clawmark Seal | --- | --- | --- | --- | --- |
+| Beastman Curved Sword | --- | --- | --- | --- | --- |
+| Beastman Cleaver | --- | --- | --- | --- | --- |
+| Regal Beast Hammer | --- | --- | --- | --- | --- |
 
 
 # Perfumer Weapons
 _Miranda Blossom, Depraved Perfumer, Perfumer_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Erdsteel Dagger | Flame of the Redmanes* | Perfumer's Craft
-
+| Erdsteel Dagger | Flame of the Redmanes* | Perfumer's Craft (Improved Perfume Attack Power) | --- | --- | Duchess, Recluse, Scholar
+| Perfumer Shield | Vow of the Indomitable | --- | --- | --- | Wylder |
+| Omenkiller Cleaver | Poisonous Mist | --- | --- | --- | Raider |
+| Pulley Crossbow | None | --- | --- | --- | Any
 
 # Omen Weapons
 _Omen, Night's Cavalry, Morgott, Lord of Blood_
@@ -226,13 +223,16 @@ _Omen, Night's Cavalry, Morgott, Lord of Blood_
 # Graveguard Weapons
 _Grave Watchdogs_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
-| --- | --- | --- | --- | --- | --- |
+| Forked Sword | --- | --- | --- | --- | --- |
+| Forked Hatchet | --- | --- | --- | --- | --- |
+| Watchdog's Sword | --- | --- | --- | --- | --- |
+| Watchdog's Staff | --- | --- | --- | --- | --- |
 
 # Deathbed Weapons
 _Death Knights, Large Wormface_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Golden Epitaph | Last Rites | 
+| Golden Epitaph | Last Rites | --- | --- | --- | --- |
 
 # Carian Weapons
 _Royal Carian Knight_
@@ -253,16 +253,12 @@ _Nox Swordstress, Nox Monk, Nox Nightmaiden_
 | Nox Flowing Hammer | Flowing Form (Hammer) | --- | --- | --- | Any |
 | Urumi | Endure | --- | --- | --- | Any |
 
-
-
-
 # Dragonkin Weapons
 _Dragonkin Soldier_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Dragonscale Blade --- | --- | --- | --- | Any |
 | Dragon Halberd --- | --- | --- | --- | Any |
-
 
 # Zamor Weapons
 _Ancient Hero of Zamor_
@@ -316,11 +312,16 @@ _Elemer of the Briars_
 _Oracle Envoys_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-
+| Envoy's Horn | --- | --- | --- | --- | Any |
+| Envoy's Longhorn | --- | --- | --- | --- | Any |
+| Envoy's Greathorn | --- | --- | --- | --- | Any |
 
 # Smithscript Weapons
 _Guardian Golem_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
+| Golem's Halberd | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- |
 | --- | --- | --- | --- | --- | --- |
 
 
