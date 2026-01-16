@@ -191,7 +191,13 @@ _Miranda Blossom, Depraved Perfumer, Perfumer_
 _Omen, Night's Cavalry, Morgott, Lord of Blood_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Sword of Milos | Shriek of Milos | 
+| Sword of Milos | Shriek of Milos | - | - | - | Undertaker, Revenant
+| Nightrider Glaive | Phantom Slash | (Charged Attacks summon Spectral Knight) | - | - | Guardian, Revenant
+| Warped Axe | Barbaric Roar* | - | - | - | Undertaker, Wylder, Raider
+| Omen Cleaver | Kick | - | - | - | Wylder, Executor, Raider
+| Regal Omen Bairn | None | - | - | - | Revenant, Recluse, Scholar
+| Morgott's Cursed Sword | Cursed-Blood Slice | - | - | - | Undertaker, Executor, Duchess
+| Pulley Bow* | Mighty Shot | - | - | - | Ironeye
 
 # Graveguard Weapons
 _Grave Watchdogs_
