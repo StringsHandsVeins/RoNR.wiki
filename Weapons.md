@@ -1,3 +1,4 @@
+!Weapon passives are still WIP!
 
 # Untied Weapons
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
