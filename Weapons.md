@@ -127,8 +127,10 @@ _Duelist, Elder Lion_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Duelist Hammer | --- | --- | --- | --- | Any |
-| Duelist Axe | --- | --- | --- | --- | Any |
+| Duelist Axe | --- | --- | --- | --- | Raider |
 | Coil Shield | --- | --- | --- | --- | Wylder |
+| Venomous Fangs | --- | --- | --- | --- | Any |
+| Katar | --- | --- | --- | --- | Executor |
 
 # Crystallean Weapons
 _Crystal Alliance, Crystalleans_
