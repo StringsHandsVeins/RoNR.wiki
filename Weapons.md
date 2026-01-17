@@ -65,7 +65,8 @@ _Redmane Knights_
 | Starscourge Greatswords | Starcaller Cry | Power of the Starscourge | --- | --- | --- |
 | Flamberge | Flaming Strike | Witch Slayer (Raise Attack Power after taking Magic Damage) | --- | --- | Wylder 
 | Redmane Soldier Sword | Flaming Strike | --- | --- | --- | Scholar |
-| Lion Greatbow | Rain of Radahn | --- | --- | --- | --- |
+| Lion Greatbow | Rain of Radahn | --- | --- | --- | Raider, Ironeye |
+| Redmane Shield | No Skill | (Ignites Right-Hand Armament while under 55% HP) | --- | --- | --- |
 
 # Godskin Weapons
 _Godskin Noble, Godskin Apostle_
