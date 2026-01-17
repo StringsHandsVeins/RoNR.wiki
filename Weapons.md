@@ -10,23 +10,23 @@ _Lordsworn Knight, Artorias, Dancer of the Boreal Valley_
 | Zweihander | Charge Forth | --- | --- | --- | Wylder |
 | Claymore | Giant Hunt | --- | --- | --- | Wylder |
 | Great Epée | Glintblade Phalanx | --- | --- | --- | Guardian |
-| Scavenger's Sword | --- | --- | --- | --- | Executor |
-| Dismounter | --- | --- | --- | --- | Wylder |
-| Moonveil | --- | --- | --- | --- | Recluse |
-| Twinned Knight's Swords | --- | --- | --- | --- | Duchess |
+| Scavenger's Sword | Seppuku | --- | --- | --- | Executor |
+| Dismounter | Lion's Claw | --- | --- | --- | Wylder |
+| Moonveil | Transient Moonlight | --- | --- | --- | Recluse |
+| Twinned Knight's Swords | Ice Spear | --- | --- | --- | Duchess |
 | Scythe | --- | --- | --- | --- | Revenant |
-| Petal Whip | --- | --- | --- | --- | Duchess |
+| Petal Whip | Bloodhound's Step | --- | --- | --- | Duchess |
 | Spiked Caestus | --- | --- | --- | --- | Raider |
 | Star Fist | --- | --- | --- | --- | Raider |
-| Katar | --- | --- | --- | --- | Executor |
-| Hook Claws | --- | --- | --- | --- | Undertaker, Raider |
-| Buckler | --- | --- | --- | --- | Wylder |
-| Lordsworn Shield | --- | --- | --- | --- | Guardian |
-| Astrologer Staff | --- | --- | --- | --- | Duchess, Recluse |
-| Pulley Bow | --- | --- | --- | --- | Ironeye |
-| Hand Ballista | --- | --- | --- | --- | Raider |
-| Chainlink Flail | --- | --- | --- | --- | Undertaker |
-| Estoc | --- | --- | --- | --- | Scholar |
+| Katar | Parry | --- | --- | --- | Executor |
+| Hook Claws | Endure | --- | --- | --- | Undertaker, Raider |
+| Buckler | Buckler Parry | --- | --- | --- | Wylder |
+| Lordsworn Shield | None | --- | --- | --- | Guardian |
+| Astrologer Staff | None | --- | --- | --- | Duchess, Recluse |
+| Pulley Bow | Mighty Shot | --- | --- | --- | Ironeye |
+| Hand Ballista | Kick | --- | --- | --- | Raider |
+| Chainlink Flail | Barbaric Roar | --- | --- | --- | Undertaker |
+| Estoc | Impaling Thrust | --- | --- | --- | Scholar |
 
 # Crucible Weapons  
 _Crucible Knight Ordovis, Crucible Knight Siluria, Golden Hippopotamus_
@@ -73,11 +73,11 @@ _Godskin Noble, Godskin Apostle_
 | --- | --- | --- | --- | --- | --- |
 | Godskin Stitcher | Repeating Thrust | --- | --- | --- | Guardian
 | Godslayer Greatsword | The Queen's Black Flames | Ambition's Fires (Charge Attacks produce Black Flames) | --- | --- | Wylder |
-| Godskin Peeler | --- | --- | --- | --- | Any |
-| Celebrant Ribrake --- | --- | --- | --- | Revenant |
-| Celebrant Cleaver --- | --- | --- | --- | Undertaker |
-| Celebrant Skull --- | --- | --- | --- | Raider |
-| Godslayer Seal --- | --- | --- | --- | Recluse |
+| Godskin Peeler | Black Flame Tornado | --- | --- | --- | Any |
+| Celebrant Ribrake | --- | --- | --- | --- | Revenant |
+| Celebrant Cleaver | --- | --- | --- | --- | Undertaker |
+| Celebrant Skull | Stamp (Up) | --- | --- | --- | Raider |
+| Godslayer Seal | None | --- | --- | --- | Recluse |
 
 # Fellgod Weapons
 _Fire Monk, Fire Prelate, Flame Chariots_
@@ -85,16 +85,16 @@ _Fire Monk, Fire Prelate, Flame Chariots_
 | --- | --- | --- | --- | --- | --- |
 | Flame Mace | --- | --- | --- | --- | Undertaker |
 | Flame Blade | --- | --- | --- | --- | Revenant, Wylder |
-| Giant Seal | --- | --- | --- | --- | Recluse |
+| Giant Seal | None | --- | --- | --- | Recluse |
 | Giant's Red Braid --- | --- | --- | --- | Duchess |
 | Thorned Whip | --- | --- | --- | --- | Undertaker |
-| Inferno Crozier | --- | --- | --- | --- | Raider |
+| Inferno Crozier | Prelate's Charge | --- | --- | --- | Raider |
 
 # Starbeast Weapons
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Alabaster Lord's Greatsword | Alabaster Lord's Repulsion |
-| Onyx Lord Sword | --- | --- | --- | --- | Executor |
+| Alabaster Lord's Greatsword | Alabaster Lord's Pull | --- | --- | --- | Wylder |
+| Onyx Lord Sword | Ony'x Lords Repulsion | --- | --- | --- | Executor |
 | Wing of Astel | Nebula (Wing) | Power of the Lightless Void | --- | --- | Scholar. Recluse |
 | Fallingstar Beast Jaw | --- | --- | --- | --- | Raider, Guardian |
 | Bastard's Stars | Nebula (Stars) | Power of the Lightless Void | --- | --- | Recluse |
@@ -103,31 +103,31 @@ _Fire Monk, Fire Prelate, Flame Chariots_
 # Volcano Weapons
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Blasphemous Blade | Taker's Flames | Power of the Blasphemous | --- | --- | --- |
+| Blasphemous Blade | Taker's Flames | Power of the Blasphemous | --- | --- | Wylder |
 | Gelmir Staff | --- | --- | --- | --- | Recluse, Duchess |
-| Magma Blade | Sea of Magma | (Charged Attacks produce Magma) | --- | --- | --- |
-| Black Bow | Barrage | (Add Fire to Weapon) | --- | --- | --- |
+| Magma Blade | Sea of Magma | (Charged Attacks produce Magma) | --- | --- | Scholar, Duchess |
+| Black Bow | Barrage | (Add Fire to Weapon) | --- | --- | Ironeye |
 | Ringed Finger | Claw Flick | --- | --- | --- | Undertaker |
 
 # Decay Weapons
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Antspur Rapier | Poison-Moth Flight | 
-| Cleanrot Knight's Sword | --- | --- | --- | --- | --- |
-| Serpentbone Blade | --- | --- | --- | --- | --- |
+| Antspur Rapier | Poison-Moth Flight |  --- | --- | --- | Scholar, Duchess, Ironeye |
+| Cleanrot Knight's Sword | --- | --- | --- | --- | Scholar, Wylder |
+| Serpentbone Blade | --- | --- | --- | --- | Any |
 | Serpent Bow | Barrage | --- | --- | --- | Ironeye |
-| Hand of Malenia | --- | --- | --- | --- | --- |
-| Pest's Glaive | --- | --- | --- | --- | --- |
-| Ant's Skullplate | --- | --- | --- | --- | --- |
-| Scorpion's Stinger | --- | --- | --- | --- | --- |
+| Hand of Malenia | --- | --- | --- | --- | Executor |
+| Pest's Glaive | Double Slash | --- | --- | --- | Guardian |
+| Ant's Skullplate | --- | --- | --- | --- | Guardian, Raider |
+| Scorpion's Stinger | Repeating Thrust | --- | --- | --- | Duchess, Ironeye |
 
 # Duelist Weapons
 _Duelist, Elder Lion_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Duelist Hammer | --- | --- | --- | --- | --- |
-| Duelist Axe | --- | --- | --- | --- | --- |
-| Coil Shield | --- | --- | --- | --- | --- |
+| Duelist Hammer | --- | --- | --- | --- | Any |
+| Duelist Axe | --- | --- | --- | --- | Any |
+| Coil Shield | --- | --- | --- | --- | Wylder |
 
 # Crystallean Weapons
 _Crystal Alliance, Crystalleans_
@@ -144,7 +144,7 @@ _Lesser Dragon, Ice Mountain Dragon, Magmawyrm_
 | Eleonora's Poleblade | Bloodflame Dance | --- | --- | --- | Any |
 | Communion Seal | None | --- | --- | --- | Executor, Undertaker, Recluse |
 | Magmawyrm Scalesword | --- | --- | --- | --- | Wylder |
-| Nagakiba | Piercing Fang | --- | --- | --- | --- |
+| Nagakiba | Piercing Fang | --- | --- | --- | Duchess, Executor |
 
 # AncientDragon Weapons
 _Draconic Tree Sentinel, Ancient Dragon_
@@ -153,7 +153,7 @@ _Draconic Tree Sentinel, Ancient Dragon_
 | Dragon King's Cragblade | Thundercloud Form | 
 | Leyndell Knight's Sword | Lightning Slash | - | - | - | Wylder
 | Bolt of Gransax | --- | --- | --- | --- | Ironeye, Guardian |
-| Grave Stone Seal | --- | --- | --- | --- | --- |
+| Grave Stone Seal | --- | --- | --- | --- | Any, Recluse |
 | Dragon Greatclaw | --- | --- | --- | --- | Raider, Guardian |
 | Dragonclaw shield | --- | --- | --- | --- | Guardian |
 
