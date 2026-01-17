@@ -78,9 +78,11 @@
 | Warlock's Syringes | Reduces FP Consumption after Critical Hit | Utility
 | Pyroclastic Idol | Chance to raise Pillars of Flame when taking Attacks | Damage
 | Shock Lantern | Repeated Hits enchant Armament with increasing Fire Damage | Damage
-| Dreaming Homunculus | Raises Defenses and Attack Power when struck by Madness | Damage, Utility
+| Tanglehorn Growth | Raises Resistances by 50 (+50 per stack) | Utility
 | Gravity Plating | Chance to cause a Gravity Wave activating Cragblade for 40 (+40 per stack) added physical and stance Damage on taking Attacks  | Damage
 | Warsurgeon's Scalpel | Inflict 40 (+40 per stack) Bleed for 30 seconds after Critical Hit | Damage
+| Runalds Band | Charged Attacks blast Enemies with Runic Ice Storm. Recharges after 30 seconds. | Damage
+| Kjaro's Band | Charged Attacks blast Enemies with Runic Fire. Recharges after 30 seconds. | Damage
 
 ***
 
