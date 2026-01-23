@@ -6,19 +6,16 @@ _Lordsworn Knight, Artorias, Dancer of the Boreal Valley_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Parrying Dagger | Buckler Parry | Crowd Pleaser (Critical Hits earn Runes) | - | - | Duchess
-| Miséricorde | Impaling Thrust | Warsurgeon's Mercy (Critical Hits inflict Blood Loss) | - | - | Duchess
 | Zweihander | Charge Forth | --- | --- | --- | Wylder |
 | Claymore | Giant Hunt | --- | --- | --- | Wylder |
 | Great Epée | Glintblade Phalanx | --- | --- | --- | Guardian |
 | Scavenger's Sword | Seppuku | --- | --- | --- | Executor |
 | Dismounter | Lion's Claw | --- | --- | --- | Wylder |
-| Moonveil | Transient Moonlight | --- | --- | --- | Recluse |
 | Twinned Knight's Swords | Ice Spear | --- | --- | --- | Duchess |
 | Scythe | --- | --- | --- | --- | Revenant |
 | Petal Whip | Bloodhound's Step | --- | --- | --- | Duchess |
 | Spiked Caestus | --- | --- | --- | --- | Raider |
 | Star Fist | --- | --- | --- | --- | Raider |
-| Katar | Parry | --- | --- | --- | Executor |
 | Hook Claws | Endure | --- | --- | --- | Undertaker, Raider |
 | Buckler | Buckler Parry | --- | --- | --- | Wylder |
 | Lordsworn Shield | None | --- | --- | --- | Guardian |
@@ -168,6 +165,9 @@ _Tree Sentinel, Tree Avatar, Tree Spirit_
 | Inseparable Sword | Sacred Blade | - | - | - | Wylder
 | Coded Sword | Unblockable Blade | - | - | - | Scholar 
 | Sacred Relic Sword | Wave of Gold | Power of the Greater Will | - | - | Revenant
+| Golden Order Seal | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- |
 
 # Misbegotten Weapons
 _Leonine Misbegotten_
@@ -177,19 +177,31 @@ _Leonine Misbegotten_
 | Grafted Blade | Oath of Vengeance | Power of Vengeance
 | Ruin's Greatsword | Wave of Destruction | Power of Destruction
 | Golden Order Greatsword | Establish Order | Power of the Golden Order
+| --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- |
 
 # Academy Weapons
 _Red Wolf_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Glintstone Kris | Glintstone Dart | Witch's Ambition ()
+| Glintstone Kris | Glintstone Dart | Witch's Ambition () | --- | --- | --- |
+| Academy Staff | --- | --- | --- | --- | --- |
+| Haima Staff | --- | --- | --- | --- | --- |
+| Pickaxe | --- | --- | --- | --- | --- |
+| Cuckoo Knight's Shield | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- |
 
 # Dynasty Weapons
 _Sanguine Noble, Lord of Blood_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Reduvia | Reduvia Blood-Blade | 
-| Bloody Helice | Dynasty's Finesse | 
+| Bloody Helice | Dynasty's Finesse |
+| Spiked Palisade Shield | --- | --- | --- | --- | --- |
+| Dynasty Seal | --- | --- | --- | --- | --- |
+| Mohg's Sacred Spear | --- | --- | --- | --- | --- |
 
 # Beastman Weapons
 _Farum Azula Beastmen_
@@ -210,6 +222,7 @@ _Miranda Blossom, Depraved Perfumer, Perfumer_
 | Perfumer Shield | Vow of the Indomitable | --- | --- | --- | Wylder |
 | Omenkiller Cleaver | Poisonous Mist | --- | --- | --- | Raider |
 | Pulley Crossbow | None | --- | --- | --- | Any
+| Perfumer's Seal | --- | --- | --- | --- | --- |
 
 # Omen Weapons
 _Omen, Night's Cavalry, Morgott, Lord of Blood_
@@ -241,12 +254,12 @@ _Death Knights, Large Wormface_
 _Royal Carian Knight_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Royal Greatsword | Wolf's Assault | Shadow's Loyalty
-| Sword of Night and Flame | Night and Flame Stance | Power of Night and Flame |
-| Carian Knight's Sword | Carian Grandeur | 
-| Rogier's Rapier | Carian Greatsword | 
-| Troll Knight's Sword | Glintblade Phalanx | 
-| Dark Moon Greatsword | Moonlight Greatsword | Power of the Dark Moon
+| Royal Greatsword | Wolf's Assault | Shadow's Loyalty | --- | --- | --- |
+| Sword of Night and Flame | Night and Flame Stance | Power of Night and Flame | --- | --- | --- |
+| Carian Knight's Sword | Carian Grandeur | --- | --- | --- | --- | 
+| Rogier's Rapier | Carian Greatsword | --- | --- | --- | --- | 
+| Troll Knight's Sword | Glintblade Phalanx | --- | --- | --- | --- | 
+| Dark Moon Greatsword | Moonlight Greatsword | Power of the Dark Moon | --- | --- | --- |
 
 # Nox Weapons
 _Nox Swordstress, Nox Monk, Nox Nightmaiden_
@@ -260,8 +273,8 @@ _Nox Swordstress, Nox Monk, Nox Nightmaiden_
 _Dragonkin Soldier_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Dragonscale Blade --- | --- | --- | --- | Any |
-| Dragon Halberd --- | --- | --- | --- | Any |
+| Dragonscale Blade | --- | --- | --- | --- | Any |
+| Dragon Halberd | --- | --- | --- | --- | Any |
 
 # Zamor Weapons
 _Ancient Hero of Zamor_
@@ -276,28 +289,41 @@ _Grafted Scion, Grafted Monarch_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
 | Ornamental Straight Swords | Golden Tempering | 
-| Axe of Godrick
-| Grafted Dragon
+| Axe of Godrick | --- | --- | --- | --- | --- |
+| Grafted Dragon | --- | --- | --- | --- | --- |
 
 # Stormlord Weapons
 _Nameless King, Banished Knight (Red Eyes), Outland Commander_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Warhawk's Talons | Storm Blade | 
-| Banished Knight's Greatsword | Storm Blade* | 
+| Warhawk's Talons | Storm Blade | --- | --- | --- | --- |
+| Banished Knight's Greatsword | Storm Blade* | --- | --- | --- | --- |
+| Banished Knight's Shield | --- | --- | --- | --- | --- |
+| Banished Knight's Halberd | --- | --- | --- | --- | --- |
+| Veteran's Leg | --- | --- | --- | --- | --- |
+| Stormhawk Axe | --- | --- | --- | --- | --- |
+| Serpent-Hunter | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- |
 
 # Necromancer Weapons
 _Death Rite Bird, Tibia Mariner_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Death's Poker | Ghostflame Ignition | Spirit Kindling
-| Helphen's Steeple | Ruinous Ghostflame | 
+| Death's Poker | Ghostflame Ignition | Spirit Kindling (Attacks summon Vengeful Spirits) | --- | --- | --- |
+| Helphen's Steeple | Ruinous Ghostflame | --- | --- | --- | --- |
+| Glaive | Stamp* (Upwards Cut) | --- | --- | --- | --- |
+| Rosus' Axe | --- | --- | --- | --- | --- |
+| Prince of Death's Staff | --- | --- | --- | --- | --- |
+| Twin-Bird Kite Shield | --- | Sacrificial Branch-Swords (Raise Attack Power and Defenses at low HP) | --- | --- | --- |
 
 # Black-Blade Weapons
 _Black Blade Kindred_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Gargoyle's Black Blade | Corpse-Wax Cutter | 
+| Gargoyle's Black Blade | Corpse-Wax Cutter | --- | --- | --- | --- |
+| Gargoyle's Black Blades | Storm Caller* | --- | --- | --- | --- |
+| Gargoyle's Black Halberd | Storm Caller* | --- | --- | --- | --- |
+| Gargoyle's Black Axe | Earthshaker* | --- | --- | --- | --- |
 
 # St. Trina Weapons
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
@@ -308,7 +334,7 @@ _Black Blade Kindred_
 _Elemer of the Briars_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Marais Executioner's Sword | Eochaid's Dancing Blade | Power of House Marais | - | - | Wylder, Guardian
+| Marais Executioner's Sword | Eochaid's Dancing Blade | Power of House Marais | - | - | Any
 | Briar Greatshield | No Skill | (Retaliate with a Burst of Thorns when guarding Attacks) | - | - | Guardian
 
 # Oracle Weapons
@@ -323,9 +349,18 @@ _Oracle Envoys_
 _Guardian Golem_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
 | --- | --- | --- | --- | --- | --- |
-| Golem's Halberd | --- | --- | --- | --- | --- |
+| Golem's Halberd | Charge Forth | --- | --- | --- | --- |
+| Miséricorde | Impaling Thrust | Warsurgeon's Mercy (Critical Hits inflict Blood Loss) | - | - | Duchess
+| Moonveil | Transient Moonlight | --- | Physical, Magic, Bloodloss | --- | Recluse |
 | --- | --- | --- | --- | --- | --- |
 | --- | --- | --- | --- | --- | --- |
+
+# Bloodhound Weapons
+_Bloodhound Knight_
+| Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
+| --- | --- | --- | --- | --- | --- |
+| Bloodhound's Fang | Bloodhound's Finesse | Bloodhound's Loyalty () | Physical, Bloodloss | --- | Any |
+| Bloodhound's Claws | --- | Bloodhound's Finesse (Enhances dodging at full Health) | Physical, Bloodloss  | --- | Any |
 
 
 
