@@ -11,18 +11,17 @@
 | Crusade Insignia | Raise Attack Power by 10% (+10% per stack) for 25 seconds on Kill | Damage
 | Sparkling Concoction | Raises Elemental Damage by 5%[( ! )](#spoctionnote) | Damage
 | Carefree Melody | Regenerates 1 (+1 per stack) HP every 2 seconds | Healing
-| Opaline Odd-tear | Grants a Bubbleshield that absorbs 30% (+30% per stack) damage once. Recharges out of Danger[( ! )](#opalnote) | Utility
-| Glintfly Larva | Regenerates (+ per stack) every seconds while decaying | Utility
+| Opaline Odd-tear | Grants a Bubbleshield that absorbs 30% (+30% per stack) damage once. Recharges out of Danger | Utility
+| Glintfly Larva | Raises Magic Attack Power by 20% (+20% per stack) while decaying | Utility
 | Hardshell Mites | Raise Damage Absorption by 20% (+20% per stack) while decaying | Utility
 | Spirithorn Dagger | Thrown Items restore (+ per stack) FP on Hit | Utility
 | Warrior-Jar Shard | Raises Weapon Art Damage by 20% (+20% per stack) | Damage
 | Shattering Justice | Raises Stance and Guard Damage by 20% (+20% per stack) | Damage
-| Tritip Dagger | Inflicts 5 (+5 per stack) Bleed on Hit | Damage
+| Tritip Dagger | Inflicts 10 (+10 per stack) Bleed on Hit | Damage
 | Heavy Shackle | Increases Guard Stability and Repel Power by | Utility
-| Searstone Whetblade | Raises Fire and Physical Damage by 2% (+2% per stack) | Damage
+| Searstone Whetblade | Raises Fire and Physical Damage by 5% (+5% per stack) | Damage
 | Backup Pouch | Provides 1 (+1 per stack) extra Character Skill charge | Utility
 | Resonant Armbrace | Raises Attack Power by 5% (+5% per stack) for 15 seconds on Guarded Attack | Damage
-| Doubtful Urn | Raises Attack power by 10% (+10% per stack), but inflicts Madness on Hit | Damage
 | Barbed Anklets | Drains HP and regenerates Stamina while sprinting and under 20% stamina | Utility
 | Spleen Oil | Raises Character Ability Attack Power by 20% (+20% per stack) | Damage
 | Training Wheels | Raises Damage Negation and Poise when guard-broken[( ! )](#treelnote) | Utility
@@ -30,11 +29,10 @@
 | Pressure Gem | Charged Spells restore (+ per stack) FP over seconds | Utility
 | Crystalline Siphon | At full Health, regenerates (+ per stack) FP | Utility
 | Vigorous Roots | Regenerates (+ per stack) HP while walking or standing | Healing
-| Warbanner | Raises Stamina Recovery by 1 (+1 per stack) for self activates War Cry and raises Damage Negation for self and allies upon expending Ultimate Art. Activating Warbanner also activates Warbanner on nearby allies. | Utility
-| Scavenger's Talons | Adds Consumables to the Passive Item Loot Pool[( ! )](#scalonnote) | Utility
+| Warbanner | Ultimate Art activates War Cry and bolsters Defenses for self and nearby Allies | Utility
 | Hearty Meal | Healing Flask regenerates additional HP and activates Barbaric Roar | Damage, Healing
-| Seeing Sphere | - | Damage
-| Springloaded Whirlblade | - | Damage
+| Seeing Sphere | 10% Chance to deal 200% Damage | Damage
+| Springloaded Whirlblade | Successive Attacks unleash Whirlblades | Damage
 | Starscourge Heirloom | Raises Strength by 5 (+5 per stack) | Damage
 | Undefeated Heirloom | Raises Dexterity by 5 (+5 per stack) | Damage
 | Stargazer Heirloom | Raises Intelligence by 5 (+5 per stack) | Damage
@@ -51,14 +49,14 @@
 | Item | Effect | Category |
 | --- | --- | --- |
 | Junia's Mace | Regenerates 20% HP (+20% per stack) over 20 seconds after landing Charged Hits | Healing
-| Infusion | While in Combat, gain 0.1% (+0.1% per stack) Maximum HP on Kill. Bonus HP is lost on Death. | Healing
+| Infusion | Gain 5 (+5 per stack) Vigor. Kills raise max HP by 0.1% (+0.1% per stack)  | Healing
 | Luminous Prosthetic | Reduces Character Skill Cooldown by 20% (+20% per stack) | Damage, Utility
 | Cherished Memory | Summons a Spectral Knight on Final Chain Hit | Damage
 | Roaring Furnace | Passively regenerates Ultimate Art Gauge | Damage, Utility
 | Radagon's Scarseal | Raises Vigor, Endurance, Strength and Dexterity by 5 (+5 per stack) | Damage, Utility
 | Marika's Scarseal | Raises Mind, Intelligence, Faith, and Arcane by 5 (+5 per stack) | Damage, Utility
 | Dread Claw | 5% Chance on Hit to summon Magma that ignites enemies | Damage
-| Carian Filigree Crest | - | Damage
+| Carian Filigree Crest | Periodically summons a Carian Phalanx | Damage
 | Rose Buckler | Gain 30% (+30% per stack) Damage Absorption while sprinting | Utility
 | Conductive Hairpin | Call down 1 (+1 per stack) Lightning Strike every 2 seconds in a 15 meter radius when your Ultimate Art is charged | Damage
 | Lifeguard Gem | Erupts with Holy Wrath when guard-broken | Damage
@@ -72,17 +70,17 @@
 | Stomping Boots | Falling to <50% Stamina while Guarding Attacks releases a Shockwave | Damage
 | Wrathful Psalms | Armament Ignites on Hit for 20 seconds after Guarding Attack | Damage
 | Heretical Tome | Fires 1 (+1 per stack) Frenzied Burst when struck by Madness | Damage
-| Soap | Cleanses Ailments every 30 seconds while decaying. On Activation, produces 20 (+20 per stack) magical bubbles that seek out targets | Damage, Utility
+| Soap | Healing Flask cleanses Ailments, producing many (+many per stack) bubbles | Damage, Utility
 | Dawn Idol | Periodically Regenerates HP for Self and Allies | Healing
 | Rabbath's Mortar | 5% Chance to fire a Missile on Hit | Damage
 | Warlock's Syringes | Reduces FP Consumption after Critical Hit | Utility
 | Pyroclastic Idol | Chance to raise Pillars of Flame when taking Attacks | Damage
-| Shock Lantern | Repeated Hits enchant Armament with increasing Fire Damage | Damage
+| Shock Lantern | Successive Attacks ignite Armament | Damage
 | Tanglehorn Growth | Raises Resistances by 50 (+50 per stack) | Utility
-| Gravity Plating | Chance to cause a Gravity Wave activating Cragblade for 40 (+40 per stack) added physical and stance Damage on taking Attacks  | Damage
+| Gravity Plating | Chance to cause a Gravity Wave activating Cragblade when taking Attacks. Cragblade adds 40 (+40 per stack) physical Damage and raises Poise damage by 20% (+20% per stack)  | Damage
 | Warsurgeon's Scalpel | Inflict 40 (+40 per stack) Bleed for 30 seconds after Critical Hit | Damage
 | Runalds Band | Charged Attacks blast Enemies with Runic Ice Storm. Recharges after 30 seconds. | Damage
-| Kjaro's Band | Charged Attacks blast Enemies with Runic Fire. Recharges after 30 seconds. | Damage
+| Kjaro's Band | Charged Attacks blast Enemies with a Pillar of Fell Flame. Recharges after 30 seconds. | Damage
 
 ***
 
@@ -101,6 +99,7 @@
 | Decayed Centipede | Poison causes Rot buildup, Rot causes Poison buildup | Damage
 | Prismatic Cometshard | Cycles through various Weapon buffs | Damage
 | Charged Glintflies | Periodically unleashes Glintflies that attack targets with ice-lightning | Damage
+| Erdtree Sap | Healing Flask also raises all stats by 10 (+10 per stack) for 30 seconds | Healing, Utility |
  
 ## Consumables
 
@@ -109,10 +108,11 @@
 
 
 <a name=opalnote>Opaline Oddtear<\a>  
- Note: 'Out of Danger' Condition only triggers after taking a Hit. Poising through Hits does not put you in danger.  
+
 
 <a name=treelnote>Training Wheels<\a>  
-Note: plans: grant's a shield when guard-broken  
+merge with lifegurad gem
+
 
 <a name=scalonnote>Scavenger's Talons<\a>  
 Note: non-stacking, will either be a relic or class or weapon effect probably. Also relic weapon discovery effects overwrite this item  
