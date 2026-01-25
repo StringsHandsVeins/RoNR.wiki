@@ -104,10 +104,10 @@
 ## Consumables
 
 ## Physics Tears
-# Usage
+### Usage
 Physics Tears are equipped in the talisman slots.
 Consuming a Flask of Wondrous Physics activates equipped Physics Tears Effects
-# Physic Tear Effects
+### Physic Tear Effects
 | Physics Tear | Effect |
 | - | - |
 | | |
