@@ -1,7 +1,7 @@
 ! Nightfarer balance is still in the works
 
 ## Wylder
-# Stats
+### Stats
 | Stat | Lvl 1 | Lvl 2 (3x +1) | Lvl 12 (3x +10) | lvl 15 (3x +15) |
 | --- | --- | --- | --- | --- |
 | VIG* | 8 | 13 | 35 | 45 |
