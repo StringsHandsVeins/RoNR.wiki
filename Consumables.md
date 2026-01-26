@@ -1,8 +1,9 @@
 ## Consumables
-(WIP)
-All consumable Items had their stack sizes doubled
-All Grease Buffs last 120 seconds
-Dragon-Wound Grease additionally adds flat physical damage
+(WIP)  
+All consumable Items had their stack sizes doubled  
+All Grease Buffs last 120 seconds  
+Dragon-Wound Grease additionally adds flat physical damage  
+
 
 ## Physics Tears
 ### Usage
