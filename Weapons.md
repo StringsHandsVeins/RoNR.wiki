@@ -1,6 +1,22 @@
 ! Weapon passives are still WIP
 ! Loot distribution does not yet match in-game distribution
 
+# Weapon Stats
+All weapons of one class share the same base damage. Additionally, all weapons gain a total of 100% damage scaling from attributes.
+
+| Weapon Class | Total Base Damage |
+| --- | --- | 
+| Daggers & Straightswords | 45
+| Greatswords, Curved Greatswords, Great Katanas,  Duelling Shields | 80
+| All Colossals | 110
+| Rapiers, Back-hand Blades, Curved Swords, Spears, Whips, Bows | 50
+| Light Greatswords, Twinblades, Heavy Spears, Halberds, Scythes | 70
+| Claws, Fists | 40
+| Katanas, Flails, Axes, Heavy Rapiers | 60
+| Hammers | 90
+| Great Hammers, Great Axes, Crossbows | 100
+| Short Bows | 30
+
 # Untied Weapons
 _Lordsworn Knight, Artorias, Dancer of the Boreal Valley_
 | Weapon | Sword Art | Passive Ability | Damage | Damage Scaling | Nightfarer |
