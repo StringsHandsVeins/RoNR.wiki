@@ -6,16 +6,16 @@ All weapons of one class share the same base damage. Additionally, all weapons g
 
 | Weapon Class | Total Base Damage |
 | --- | --- | 
-| Daggers & Straightswords | 45
-| Greatswords, Curved Greatswords, Great Katanas,  Duelling Shields | 80
-| All Colossals | 110
-| Rapiers, Back-hand Blades, Curved Swords, Spears, Whips, Bows | 50
-| Light Greatswords, Twinblades, Heavy Spears, Halberds, Scythes | 70
+| Short Bows | 30
 | Claws, Fists | 40
+| Daggers & Straightswords | 45
+| Rapiers, Back-hand Blades, Curved Swords, Spears, Whips, Bows | 50
 | Katanas, Flails, Axes, Heavy Rapiers | 60
+| Light Greatswords, Twinblades, Heavy Spears, Halberds, Scythes | 70
+| Greatswords, Curved Greatswords, Great Katanas,  Duelling Shields | 80
 | Hammers | 90
 | Great Hammers, Great Axes, Crossbows | 100
-| Short Bows | 30
+| All Colossals | 110
 
 # Untied Weapons
 _Lordsworn Knight, Artorias, Dancer of the Boreal Valley_
