@@ -24,7 +24,7 @@
 | Resonant Armbrace | Raises Attack Power by 5% (+5% per stack) for 15 seconds on Guarded Attack | Damage
 | Barbed Anklets | Drains HP and regenerates Stamina while sprinting and under 20% stamina | Utility
 | Spleen Oil | Raises Character Ability Attack Power by 20% (+20% per stack) | Damage
-| Training Wheels | Raises Damage Negation and Poise when guard-broken[( ! )](#treelnote) | Utility
+| Radiant Life-Gem | When guard-broken, emits Golden Wrath (+5% Damage per stack) and grants a bubbleshield | Utility, Damage
 | Stalwart Charm | Regenerates HP and Stamina in the Night Rain | Healing
 | Pressure Gem | Charged Spells restore (+ per stack) FP over seconds | Utility
 | Crystalline Siphon | At full Health, regenerates (+ per stack) FP | Utility
@@ -59,7 +59,6 @@
 | Carian Filigree Crest | Periodically summons a Carian Phalanx | Damage
 | Rose Buckler | Gain 30% (+30% per stack) Damage Absorption while sprinting | Utility
 | Conductive Hairpin | Call down 1 (+1 per stack) Lightning Strike every 2 seconds in a 15 meter radius when your Ultimate Art is charged | Damage
-| Lifeguard Gem | Erupts with Holy Wrath when guard-broken | Damage
 | Blood Fuel | Increases Ult Gain for 30 seconds after Critical Hit | Damage, Utility
 | Red-Wolf's Glintblades | Summons Magical Glintblades while sprinting | Damage
 | Pest's Gland | Fires sticky threads when exposed to decay | Damage
@@ -102,13 +101,6 @@
 | Erdtree Sap | Healing Flask also raises all stats by 10 (+10 per stack) for 30 seconds | Healing, Utility |
  
 ***
-
-
-<a name=opalnote>Opaline Oddtear<\a>  
-
-
-<a name=treelnote>Training Wheels<\a>  
-merge with lifegurad gem
 
 
 <a name=scalonnote>Scavenger's Talons<\a>  
