@@ -16,8 +16,11 @@ Consuming a Flask of Wondrous Physics activates equipped Physics Tears Effects
 | Night-Shrouded Veiled Tear | Creates a Black Hole that follows Caster | 120 seconds
 | Crimsonspill Crystal Tear (A & B) | Raises Maximum HP | 120 seconds
 | Charged Royal Tear | Calls down a Lightning Strike | Instant
-| Stone-Barb Cracked Tear | Next Attack breaks Poise | 120 seconds, 1 time effect
+| [WIP] Stone-Barb Cracked Tear | Next Attack breaks Poise | 120 seconds, 1 time effect
 | Blood-Sucking Crystal Tear | Restore 5% HP on Hit | 120 seconds
 | Opaline Hard-Tear | Massively raises all Damage Negation | 30 seconds
-| Entropic Crystal Tear | Inflicts a random status Ailment | 30 seconds
 | Ruptured Crystal Tear | Explodes | Instant
+| [WIP ]Entropic Crystal Tear | Inflicts a random status Ailment | 30 seconds
+| Greenspill Crystal Tear | Raises Maximum Stamina | 120 seconds |
+| Greenburst Crystal Tear | Raises Stamina Recovery Speed | 120 |
+| Crimsonburst Crystal Tear | Regenerates Health | 120 seconds |
