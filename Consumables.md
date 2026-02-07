@@ -13,7 +13,7 @@ Consuming a Flask of Wondrous Physics activates equipped Physics Tears Effects
 | Physics Tear | Effect | Duration |
 | - | - | - |
 | Shadow-Shroud Veiled Tear | Enhances Dodging | 120 seconds
-| Night-Shrouded Veiled Tear | Creates a Black Hole that follows Caster | 120 seconds
+| Night-Shrouded Veiled Tear | Creates a Black Hole that lasts 30 seconds | Instant
 | Crimsonspill Crystal Tear (A & B) | Raises Maximum HP | 120 seconds
 | Charged Royal Tear | Calls down a Lightning Strike | Instant
 | [WIP] Stone-Barb Cracked Tear | Next Attack breaks Poise | 120 seconds, 1 time effect
