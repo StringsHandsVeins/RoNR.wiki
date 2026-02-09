@@ -2,6 +2,8 @@
 (WIP)  
 All consumable Items had their stack sizes doubled  
 All Grease Buffs last 120 seconds  
+Exalted Flesh and Boiled Prawn last 120 seconds  
+Boiled Crab lasts 180 seconds  
 Dragon-Wound Grease additionally adds flat physical damage  
 
 
