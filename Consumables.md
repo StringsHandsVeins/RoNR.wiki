@@ -14,6 +14,7 @@ Consuming a Flask of Wondrous Physics activates equipped Physics Tears Effects
 ### Physic Tear Effects
 | Physics Tear | Effect | Duration |
 | - | - | - |
+| Flame-Shrouded Cracked Tear | Inflicts Fire damage on self and nearby enemies and sets armaments on fire | 120 seconds |
 | Shadow-Shroud Veiled Tear | Enhances Dodging | 120 seconds
 | Night-Shrouded Veiled Tear | Creates a Black Hole that lasts 30 seconds | Instant
 | Crimsonspill Crystal Tear (A & B) | Raises Maximum HP | 120 seconds
