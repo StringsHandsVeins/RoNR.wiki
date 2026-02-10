@@ -1,14 +1,15 @@
 ! Nightfarer balance is still in the works
+Libra deals change stat distribution to +++ scaling in the desired stat
 
 ## Wylder
 ### Stats
 | Stat | Lvl 1 | Lvl 2 (3x +1) | Lvl 12 (3x +10) | lvl 15 (3x +15) |
 | --- | --- | --- | --- | --- |
-| VIG* | 8 | 13 | 35 | 45 |
+| VIG+ | 8 | 13 | 35 | 45 |
 | END | 4 | 7 | 20 | 25 |
 | MND | 2 | 4 | 15 | 18 |
-| STR* | 2 | 4 | 25 | 37 |
-| DEX* | 2 | 4 | 25 | 37 |
+| STR+ | 2 | 4 | 25 | 37 |
+| DEX+ | 2 | 4 | 25 | 37 |
 | INT | 2 | 3 | 15 | 22 |
 | FAI | 2 | 3 | 15 | 22 |
 | ARC | 2 | 3 | 15 | 22 |
@@ -22,11 +23,11 @@ Mana bar regenerates over time.
 | Stat | Lvl 1 | Lvl 2 (3x +1) | Lvl 12 (3x +10) | lvl 15 (3x +15) |
 | --- | --- | --- | --- | --- |
 | VIG | 8 | 12 | 25 | 30 |
-| END* | 4 | 8 | 30 | 40 |
+| END+ | 4 | 8 | 30 | 40 |
 | MND | 2 | 4 | 15 | 18 |
-| STR* | 2 | 4 | 25 | 37 |
+| STR+ | 2 | 4 | 25 | 37 |
 | DEX | 2 | 3 | 15 | 22 |
-| INT* | 2 | 4 | 25 | 37 |
+| INT+ | 2 | 4 | 25 | 37 |
 | FAI | 2 | 3 | 15 | 22 |
 | ARC | 2 | 3 | 15 | 22 |
 | DMG | 100% | 101% | 110% | 115% |
@@ -40,13 +41,13 @@ Mana Bar is charged from guarding attacks
 | Stat | Lvl 1 | Lvl 2 (3x +1) | Lvl 12 (3x +10) | lvl 15 (3x +15) |
 | --- | --- | --- | --- | --- |
 | VIG | 8 | 12 | 25 | 30 |
-| END* | 4 | 8 | 30 | 40 |
+| END+ | 4 | 8 | 30 | 40 |
 | MND | 2 | 4 | 15 | 18 |
 | STR | 2 | 3 | 15 | 22 |
-| DEX* | 2 | 4 | 25 | 37 |
+| DEX+ | 2 | 4 | 25 | 37 |
 | INT | 2 | 3 | 15 | 22 |
 | FAI | 2 | 3 | 15 | 22 |
-| ARC* | 2 | 4 | 25 | 37 |
+| ARC+ | 2 | 4 | 25 | 37 |
 | DMG | 100% | 101% | 110% | 115% |
 ### Passive Abilities
 Increased Item Discovery*  
@@ -58,10 +59,10 @@ Mana bar is charged from landing the final hit of a light attack chain
 | --- | --- | --- | --- | --- |
 | VIG | 8 | 12 | 25 | 30 |
 | END | 4 | 7 | 20 | 25 |
-| MND* | 2 | 5 | 25 | 33 |
+| MND+ | 2 | 5 | 25 | 33 |
 | STR | 2 | 3 | 15 | 22 |
-| DEX* | 2 | 4 | 25 | 37 |
-| INT* | 2 | 4 | 25 | 37 |
+| DEX+ | 2 | 4 | 25 | 37 |
+| INT+ | 2 | 4 | 25 | 37 |
 | FAI | 2 | 3 | 15 | 22 |
 | ARC | 2 | 3 | 15 | 22 |
 | DMG | 100% | 101% | 110% | 115% |
@@ -73,9 +74,9 @@ Mana Bar charges when performing critical attacks
 | Stat | Lvl 1 | Lvl 2 (3x +1) | Lvl 12 (3x +10) | lvl 15 (3x +15) |
 | --- | --- | --- | --- | --- |
 | VIG | 8 | 12 | 25 | 30 |
-| END* | 4 | 8 | 30 | 40 |
+| END+ | 4 | 8 | 30 | 40 |
 | MND | 2 | 4 | 15 | 18 |
-| STR** | 2 | 5 | 35 | 52 |
+| STR++ | 2 | 5 | 35 | 52 |
 | DEX | 2 | 3 | 15 | 22 |
 | INT | 2 | 3 | 15 | 22 |
 | FAI | 2 | 3 | 15 | 22 |
@@ -92,9 +93,9 @@ Mana Bar charges from taking attacks
 | END | 4 | 7 | 20 | 25 |
 | MND | 2 | 4 | 15 | 18 |
 | STR | 2 | 3 | 15 | 22 |
-| DEX* | 2 | 4 | 25 | 37 |
-| INT* | 2 | 4 | 25 | 37 |
-| FAI* | 2 | 4 | 25 | 37 |
+| DEX+ | 2 | 4 | 25 | 37 |
+| INT+ | 2 | 4 | 25 | 37 |
+| FAI+ | 2 | 4 | 25 | 37 |
 | ARC | 2 | 3 | 15 | 22 |
 | DMG | 100% | 101% | 110% | 115% |
 ### Passive Abilities
@@ -109,9 +110,9 @@ Mana Bar charges from defeating enemies
 | MND | 2 | 4 | 15 | 18 |
 | STR | 2 | 3 | 15 | 22 |
 | DEX | 2 | 3 | 15 | 22 |
-| INT* | 2 | 4 | 25 | 37 |
-| FAI* | 2 | 4 | 25 | 37 |
-| ARC* | 2 | 4 | 25 | 37 |
+| INT+ | 2 | 4 | 25 | 37 |
+| FAI+ | 2 | 4 | 25 | 37 |
+| ARC+ | 2 | 4 | 25 | 37 |
 | DMG | 100% | 101% | 110% | 115% |
 ### Passive Abilities
 Mana Bar charges from collecting Affinity residue
@@ -124,10 +125,10 @@ Mana Bar charges from collecting Affinity residue
 | END | 4 | 7 | 20 | 25 |
 | MND | 2 | 4 | 15 | 18 |
 | STR | 2 | 3 | 15 | 22 |
-| DEX* | 2 | 4 | 25 | 37 |
+| DEX+ | 2 | 4 | 25 | 37 |
 | INT | 2 | 3 | 15 | 22 |
-| FAI* | 2 | 4 | 25 | 37 |
-| ARC* | 2 | 4 | 25 | 37 |
+| FAI+ | 2 | 4 | 25 | 37 |
+| ARC+ | 2 | 4 | 25 | 37 |
 | DMG | 100% | 101% | 110% | 115% |
 ### Passive Abilities
 Mana Bar is charged when activating Cursed Sword Ability: Sun Catcher
@@ -140,10 +141,10 @@ Mana Bar is charged when activating Cursed Sword Ability: Sun Catcher
 | END | 4 | 7 | 20 | 25 |
 | MND | 2 | 4 | 15 | 18 |
 | STR | 2 | 3 | 15 | 22 |
-| DEX* | 2 | 4 | 25 | 37 |
+| DEX+ | 2 | 4 | 25 | 37 |
 | INT | 2 | 3 | 15 | 22 |
 | FAI | 2 | 3 | 15 | 22 |
-| ARC** | 2 | 5 | 35 | 52 |
+| ARC++ | 2 | 5 | 35 | 52 |
 | DMG | 100% | 101% | 110% | 115% |
 ### Passive Abilities
 Mana Bar is charged on thrown item attacks
@@ -155,11 +156,11 @@ Mana Bar is charged on thrown item attacks
 | VIG | 8 | 12 | 25 | 30 |
 | END | 4 | 7 | 20 | 25 |
 | MND | 2 | 4 | 15 | 18 |
-| STR* | 2 | 4 | 25 | 37 |
+| STR+ | 2 | 4 | 25 | 37 |
 | DEX | 2 | 3 | 15 | 22 |
 | INT | 2 | 3 | 15 | 22 |
-| FAI* | 2 | 4 | 25 | 37 |
-| ARC* | 2 | 4 | 25 | 37 |
+| FAI+ | 2 | 4 | 25 | 37 |
+| ARC+ | 2 | 4 | 25 | 37 |
 | DMG | 100% | 101% | 110% | 115% |
 ### Passive Abilities
 Mana Bar is charged on landing Attacks
