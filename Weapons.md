@@ -1,6 +1,9 @@
 ! Weapon passives are still WIP
 ! Loot distribution does not yet match in-game distribution
 
+Evergaols reward a completely random weapon  
+Sorcerer's Rise rewards random spell catalysts  
+
 # Weapon Stats
 All weapons of one class share the same base damage. Additionally, all weapons gain a total of 100% damage scaling from attributes.
 
