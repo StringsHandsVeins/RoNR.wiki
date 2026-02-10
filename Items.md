@@ -51,7 +51,7 @@
 | Junia's Mace | Regenerates 20% HP (+20% per stack) over 20 seconds after landing Charged Hits | Healing
 | Infusion | Gain 5 (+5 per stack) Vigor. Kills raise max HP by 0.1% (+0.1% per stack)  | Healing
 | Luminous Prosthetic | Reduces Character Skill Cooldown by 20% (+20% per stack) | Damage, Utility
-| Cherished Memory | Summons a Spectral Knight on Final Chain Hit | Damage
+| Cherished Memory | Raises Final Chain Attack Damage by 20% (+20% per stack). Final Chain Attacks summon a phantom that performs an additional Final Chain Attack with 200 base damage | Damage
 | Roaring Furnace | Passively regenerates Ultimate Art Gauge | Damage, Utility
 | Radagon's Scarseal | Raises Vigor, Endurance, Strength and Dexterity by 5 (+5 per stack) | Damage, Utility
 | Marika's Scarseal | Raises Mind, Intelligence, Faith, and Arcane by 5 (+5 per stack) | Damage, Utility
