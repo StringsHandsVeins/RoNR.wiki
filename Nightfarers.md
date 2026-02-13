@@ -16,7 +16,8 @@ Libra deals change stat distribution to +++ scaling in the desired stat
 | DMG | 100% | 101% | 110% | 115% |
 ### Passive Abilities:
 Avoid a Killing Blow once.  
-Mana bar regenerates over time.
+Mana bar regenerates over time.  
+Skill attack follow-up can be performed with most weapon types.
 
 ## Guardian
 ### Stats
