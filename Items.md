@@ -5,16 +5,16 @@
 | Crimson Amber Fragment | Raises Vigor by 2 (+2 per stack) and Maximum HP by 1% (+1% per stack) | Healing
 | Viridian Amber Fragment | Raises Endurance by 2 (+2 per stack) and Maximum Stamina by 1% (+1% per stack) | Utility
 | Cerulean Amber Fragment | Raises Mind by 2 (+2 per stack) and Maximum FP by 1% (+1% per stack) | Utility
-| Bullgoat Totem | Increases Damage Absorption and Poise by 20% (+20% per stack) for 5 seconds on Two-Handed Hit | Utility
+| Bullgoat Totem | Increases Damage Absorption by 10% (+10% per stack) and Poise by 20% (+20% per stack) for 5 seconds on Two-Handed Hit | Utility
 | Feedback Module | Charged Mana Abilites restore FP | Utility
 | Dancer's Hairtie | Regenerate 15% (+15% per stack) Stamina on Charged Hit | Utility
 | Crusade Insignia | Raise Attack Power by 10% (+10% per stack) for 25 seconds on Kill | Damage
-| Sparkling Concoction | Raises Elemental Damage by 5%[( ! )](#spoctionnote) | Damage
+| Sparkling Concoction | Raises Elemental Damage by 5% | Damage
 | Carefree Melody | Regenerates 1 (+1 per stack) HP every 2 seconds | Healing
 | Opaline Odd-tear | Grants a Bubbleshield that absorbs 30% (+30% per stack) damage once. Recharges out of Danger | Utility
 | Glintfly Larva | Raises Magic Attack Power by 20% (+20% per stack) while decaying | Utility
 | Hardshell Mites | Raise Damage Absorption by 20% (+20% per stack) while decaying | Utility
-| Spirithorn Dagger | Thrown Items restore (+ per stack) FP on Hit | Utility
+| Spirithorn Dagger | Thrown Items restore 10 (10+ per stack) FP on Hit | Utility
 | Warrior-Jar Shard | Raises Weapon Art Damage by 20% (+20% per stack) | Damage
 | Shattering Justice | Raises Stance and Guard Damage by 20% (+20% per stack) | Damage
 | Tritip Dagger | Inflicts 10 (+10 per stack) Bleed on Hit | Damage
@@ -49,7 +49,7 @@
 | Item | Effect | Category |
 | --- | --- | --- |
 | Junia's Mace | Regenerates 20% HP (+20% per stack) over 20 seconds after landing Charged Hits | Healing
-| Infusion | Gain 5 (+5 per stack) Vigor. Kills raise max HP by 0.1% (+0.1% per stack)  | Healing
+| Infusion | Gain 1 (+1 per stack) Vigor. Kills raise max HP by 0.1% (+0.1% per stack)  | Healing
 | Luminous Prosthetic | Reduces Character Skill Cooldown by 20% (+20% per stack) | Damage, Utility
 | Cherished Memory | Raises Final Chain Attack Damage by 20% (+20% per stack). Final Chain Attacks summon a phantom that performs an additional Final Chain Attack with 200 base damage | Damage
 | Roaring Furnace | Passively regenerates Ultimate Art Gauge | Damage, Utility
@@ -60,7 +60,7 @@
 | Rose Buckler | Gain 30% (+30% per stack) Damage Absorption while sprinting | Utility
 | Conductive Hairpin | Call down 1 (+1 per stack) Lightning Strike every 2 seconds in a 15 meter radius when your Ultimate Art is charged | Damage
 | Blood Fuel | Increases Ult Gain for 30 seconds after Critical Hit | Damage, Utility
-| Red-Wolf's Glintblades | Summons Magical Glintblades while sprinting | Damage
+| Red-Wolf's Glintblades | Glintblade Damage +10% (+10% per stack). Sprinting summons Magical Glintblades | Damage
 | Pest's Gland | Fires sticky threads when exposed to decay | Damage
 | Impact Converter | Hammers, Greathammers & Colossal Weapons cause an explosion on Charged, Final Chain and Guard-Counter Hits | Damage
 | Sweetrot Nursery | Produces 1 (+1 per stack) swarm of Blood-flies every 15 seconds while decaying | Damage
@@ -74,7 +74,7 @@
 | Rabbath's Mortar | 5% Chance to fire a Missile on Hit | Damage
 | Warlock's Syringes | Reduces FP Consumption after Critical Hit | Utility
 | Pyroclastic Idol | Chance to raise Pillars of Flame when taking Attacks | Damage
-| Shock Lantern | Successive Attacks ignite Armament | Damage
+| Shock Lantern | Gain +10 (+10 per stack) Fire Damage on Hit. Damage Bonus is lost out of Combat | Damage
 | Tanglehorn Growth | Raises Resistances by 50 (+50 per stack) | Utility
 | Gravity Plating | Chance to cause a Gravity Wave activating Cragblade when taking Attacks. Cragblade adds 40 (+40 per stack) physical Damage and raises Poise damage by 20% (+20% per stack)  | Damage
 | Warsurgeon's Scalpel | Inflict 40 (+40 per stack) Bleed for 30 seconds after Critical Hit | Damage
@@ -90,7 +90,7 @@
 | Gleeful Ghost-Lantern | - | Damage
 | Ruinous Torrent | - | Damage
 | Masochist Collar | Gain 33% (+33% per stack) at 75%, 50% and 25% HP | Damage
-| Gravelstone Flux-Pauldron | Receive Ancient Dragon Blessing when falling below 55% HP | Damage, Utility
+| Gravelstone Flux-Pauldron | Receive Ancient Dragon Blessing when falling below 55% HP: Gain +10% Damage on Dragon Cult Incantations, +10% Damage Negation and Lightning Strikes on Charged Attacks | Damage, Utility
 | Hungering Ashes | Enchant Armament with God-Slaying Flames on Dual-Wield Hit | Damage
 | Symbiotic Scorpion | Lower Enemy Defenses by 1% (+1% per stack) on Hit | Damage
 | Marred Blade | Executes Enemies with less than 10% Health remaining | Damage
