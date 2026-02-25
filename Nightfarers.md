@@ -1,4 +1,4 @@
-! Nightfarer balance is still in the works
+! Nightfarer balance is still in the works   
 Libra deals change stat distribution to +++ scaling in the desired stat
 
 ## Wylder
