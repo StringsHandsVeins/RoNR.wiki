@@ -1,4 +1,5 @@
 This is not fully implemented yet.
+This does not reflect the current state of the mod.
 Expect more changes to Item distribution and reward locations.
 
 Small enemies only drop runes or specific consumables (like small crabs dropping crabs, land squirts dropping poison grease etc)
