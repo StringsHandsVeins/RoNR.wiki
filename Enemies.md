@@ -1,6 +1,6 @@
 "+" indicates Item Lots that are affected by Item Discovery 
 
-### Basic Enemies
+# Basic Enemies
 
 ## Putrid Corpse / Large Putrid Corpse  
 DoN Mutated Variant: 100% Chance of Dormant Power [SmallReward/---/---]  
@@ -17,7 +17,7 @@ Large: 30% Chance of Primary Weapon [Ringed Finger]
 ## Wandering Noble
 Sword Variants: 5%+ Chance of Primary Weapon [Fulgur Sword, Slender Fulgur Sword]  
 
-### Bosses
+# Bosses
 
 ## Royal Carian Knight (Loretta)
 100% Chance of Dormant Power [Rare Passive/Rare Passive/---]  
