@@ -96,50 +96,48 @@ Sword Variants: 5%+ Chance of Primary Weapon [Fulgur Sword, Slender Fulgur Sword
 100% Chance of Dormant Power [Rare Passive/Rare Passive/---]  
 50%+ Chance of Primary Weapon [Snowy Crone Staff/Zamor Curved Sword]  
 
-## 
+## Grafted Scion
 100% Chance of Dormant Power [Rare Passive/Rare Passive/---]  
-50%+ Chance of Primary Weapon [  
-50%+ Chance of Secondary Weapon [  
+50%+ Chance of Primary Weapon [Ornamental Swords]  
+50%+ Chance of Secondary Weapon [Beastcrest Shield]  
 
-## 
+## Omen
 100% Chance of Dormant Power [Rare Passive/Rare Passive/---]  
-50%+ Chance of Primary Weapon [  
-50%+ Chance of Secondary Weapon [  
+50%+ Chance of Primary Weapon [Warped Axe, Omen Cleaver]  
+50%+ Chance of Secondary Weapon [Omen Bairn, Regal Omen Bairn]  
 
-## 
+## Ancestor Spirit
 100% Chance of Dormant Power [Rare Passive/Rare Passive/---]  
-50%+ Chance of Primary Weapon [  
-50%+ Chance of Secondary Weapon [  
+50%+ Chance of Primary Weapon [Horn Bow, Greathorn Hammer, Winged Greathorn]  
+50%+ Chance of Secondary Weapon [Ancestral Infant's Head, Spiral Horn-shield]  
 
-## 
+## Abductor Virgin
 100% Chance of Dormant Power [Rare Passive/Rare Passive/---]  
-50%+ Chance of Primary Weapon [  
-50%+ Chance of Secondary Weapon [  
+50%+ Chance of Primary Weapon [Inquisitor's Giradiole, Ghiza's Wheel]  
 
-## 
+## Lordsworn Knight
 100% Chance of Dormant Power [Rare Passive/Rare Passive/---]  
-50%+ Chance of Primary Weapon [  
-50%+ Chance of Secondary Weapon [  
+50%+ Chance of Primary Weapon [Lucerne, Zweihander, Lordsworn Greatsword]  
+50%+ Chance of Secondary Weapon [Lordsworn Shield]  
 
-## 
+## Spider Scorpion
 100% Chance of Dormant Power [Rare Passive/Rare Passive/---]  
-50%+ Chance of Primary Weapon [  
-50%+ Chance of Secondary Weapon [  
+50%+ Chance of Primary Weapon [Scorpion's Stinger, Antspur Rapier]  
+50%+ Chance of Secondary Weapon [Decay Seal, Black-key Crossbow]  
 
-## 
+## Demi-Human Swordmaster
 100% Chance of Dormant Power [Rare Passive/Rare Passive/---]  
-50%+ Chance of Primary Weapon [  
-50%+ Chance of Secondary Weapon [  
+50%+ Chance of Primary Weapon [Star-Lined Sword, Moonveil, Rivers of Blood, Meteoric Ore Blade, Hand of Malenia, Serpent-bone Sword]    
 
-## 
+## Astel
 100% Chance of Dormant Power [Rare Passive/Rare Passive/---]  
-50%+ Chance of Primary Weapon [  
-50%+ Chance of Secondary Weapon [  
+50%+ Chance of Primary Weapon [Wing of Astel, Jaw of Astel, Stars of Astel, Meteoric Ore Blade]  
+50%+ Chance of Secondary Weapon [Sorcery of Astel]  
 
-## 
+## Grafted Monarch
 100% Chance of Dormant Power [Rare Passive/Rare Passive/---]  
-50%+ Chance of Primary Weapon [  
-50%+ Chance of Secondary Weapon [  
+50%+ Chance of Primary Weapon [Godrick's Axe]  
+50%+ Chance of Secondary Weapon [Grafted Dragon]  
 
 ## 
 100% Chance of Dormant Power [Rare Passive/Rare Passive/---]  
