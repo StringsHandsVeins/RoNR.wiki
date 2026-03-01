@@ -2,19 +2,19 @@
 
 # Basic Enemies
 
-## Putrid Corpse / Large Putrid Corpse  
+### Putrid Corpse / Large Putrid Corpse  
 DoN Mutated Variant: 100% Chance of Dormant Power [SmallReward/---/---]  
 
-## Soldier / Foot Soldier
+### Soldier / Foot Soldier
 All Variants: 10% Chance of Dormant Power [SmallReward/---/---]  
 
-## Finger Creeper
+### Finger Creeper
 Large: 30% Chance of Primary Weapon [Ringed Finger]
 
-## Rat
+### Rat
 0.1% Chance of Dormant Power [Legendary Passive]  
 
-## Wandering Noble
+### Wandering Noble
 Sword Variants: 5%+ Chance of Primary Weapon [Fulgur Sword, Slender Fulgur Sword]  
 
 # Bosses
