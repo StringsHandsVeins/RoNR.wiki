@@ -8,6 +8,9 @@ DoN Mutated Variant: 100% Chance of Dormant Power [SmallReward/---/---]
 ## Soldier / Foot Soldier
 All Variants: 10% Chance of Dormant Power [SmallReward/---/---]  
 
+## Finger Creeper
+Large: 30% Chance of Primary Weapon [Ringed Finger]
+
 ## Rat
 0.1% Chance of Dormant Power [Legendary Passive]  
 
