@@ -2,7 +2,7 @@
 
 # Basic Enemies
 
-### __Putrid Corpse / Large Putrid Corpse  __
+### Putrid Corpse / Large Putrid Corpse
 DoN Mutated Variant: 100% Chance of Dormant Power [SmallReward/---/---]  
 
 ### Soldier / Foot Soldier
