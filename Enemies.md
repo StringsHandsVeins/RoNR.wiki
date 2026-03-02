@@ -23,6 +23,7 @@ Sword Variants: 5%+ Chance of Primary Weapon [Fulgur Sword, Slender Fulgur Sword
 100% Chance of Dormant Power [Rare Passive/Rare Passive/---]  
 50%+ Chance of Primary Weapon [Carian Warsickle]  
 50%+ Chance of Secondary Weapon [Silver Mirror-Shield, Carian Glintblade Staff, Carian Glintstone Staff, Carian Regal Scepter]  
+
 ---
 
 ### Magmawyrm / Great Wyrm
