@@ -17,6 +17,8 @@ Large: 30% Chance of Primary Weapon [Ringed Finger]
 ### Wandering Noble
 Sword Variants: 5%+ Chance of Primary Weapon [Fulgur Sword, Slender Fulgur Sword]  
 
+
+
 # Bosses
 
 ### Royal Carian Knight (Loretta)   
