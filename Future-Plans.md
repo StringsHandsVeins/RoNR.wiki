@@ -15,6 +15,9 @@ Relic Effects found on Character or Boss Relics cannot be found on regular Relic
 Slate Whetstone
 - Ultimate Art gains a lingering Fire Area of Effect
 - Wylder's Grapple can be followed up with a light-attack that ignites your weapon (Shields, Fists, Claws, Ranged Weapons & Spell Catalysts excluded)
+- Increased Fire Damage taken
+- Ultimate Art inflicts Ignite on self
+
 Wylder's Earring
 -
 
@@ -23,10 +26,19 @@ Silver Tear
 
 ### Guardian
 Stone Stake
+- Skill Attack deals less damage, but Whirlwind persists for much longer
+- Character Abilities gain Steel Guard Frames, if a Shield is equipped on back
+- Guarding Attacks during Steel Guard emits a shockwave
+- Increased Steel Guard Stamina Consumption
 
 Witch's Brooch
+- Ultimate Art heals Self and Allies
+- Guarding Attacks restores HP for nearby Allies
+- Endure through guard-break
+- 
 
 Third Volume
+-
 
 ### Ironeye
 Edge of Order
@@ -43,13 +55,14 @@ Cracked Sealing Wax
 ### Duchess
 Golden Dew
 -
+
 Crown Medal
 - Gain brief Invulnerability when using Restage
 - Backsteps grant brief Invulnerablity
 - Improved Thrusting Counter Damage
 
 Blessed Iron Coin
-- 
+- Increased Spell Attack Power after dodging
 
 ### Raider
 Torn Braided Cord
@@ -65,13 +78,20 @@ Black Claw Necklace
 ### Revenant
 Old Portrait
 - Revenant buffs summons and allies
+- Revenant slowly regenerates nearby Allies HP
+- 
+
 Small Make-up Brush
-- summons buff revenant
+- All Summons regenerate Revenants HP and Raise Revenant's Attack Power
+- Helen increases Revenant's Critical Attack Power and Max FP
+- Frederick increases Revenant's Stance Damage and Stamina
+- Sebastian increases Revenant's Damage Negation and Health
 
 ### Recluse
 Vestige of Night
 - Curse Weaver: INT stat bonuses from level-up go into ARC instead  
 - Ultimate Art inflicts blood loss and temporarily raises Vigor  
+- Nearby Blood Loss regenerates HP
 
 Bone-Like Stone
 - True Knowledge: FAI stat bonuses from level-up go into INT instead  
@@ -85,6 +105,10 @@ Bone-Like Stone
 
 ### Executor
 Blessed Flowers
+- Kills in Beast Form extend duration of Beast Form
+- Crucible Beast Roar restores HP
+- 
+
 Golden Seed
 
 ### Scholar
@@ -110,4 +134,7 @@ Golden Seed
 ## Custom Item Icons
 Custom Icons for Passive Items and Passive Weapon Abilities
 
-### Nightfarer and Weapon Moveset Tweaks
+## Nightfarer and Weapon Moveset Tweaks
+- Parries also deflect non-parryable attacks
+- Small Shields, Daggers, Rapiers, Fists and Claws Parry instead of guarding
+- Guarding is initially more effective, but guard efficiency is reduced the longer you hold a guard
