@@ -8,7 +8,7 @@ Welcome to the RoNR wiki!
 
 ## [Nightfarers](Nightfarers)
 
-## [Future Plans](Future Plans)
+## [Future Plans](Future-Plans)
 
 
 
