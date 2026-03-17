@@ -17,12 +17,15 @@ Slate Whetstone
 - Wylder's Grapple can be followed up with a light-attack that ignites your weapon (Shields, Fists, Claws, Ranged Weapons & Spell Catalysts excluded)
 Wylder's Earring
 -
+
 Silver Tear
 -
 
 ### Guardian
 Stone Stake
+
 Witch's Brooch
+
 Third Volume
 
 ### Ironeye
@@ -30,6 +33,7 @@ Edge of Order
 - Skill Attacks deal Holy Damage and restore FP
 - Improved Incantations
 - 
+
 Cracked Sealing Wax
 - Skill Attacks inflict Poison Buildup and deal extra damage against poisoned enemies
 - Increased Skill Cooldown
@@ -43,6 +47,7 @@ Crown Medal
 - Gain brief Invulnerability when using Restage
 - Backsteps grant brief Invulnerablity
 - Improved Thrusting Counter Damage
+
 Blessed Iron Coin
 - 
 
@@ -51,6 +56,7 @@ Torn Braided Cord
 - Charged Retaliate is a two-handed weapon attack
 - Gain Damage Resistance while charging attacks
 - Increased Poise while using two-handed weapons
+
 Black Claw Necklace
 - Dual-Wield Attacks increase Final Chain Attack Damage on Hit
 - Stamina Recovery on Hit
@@ -66,9 +72,11 @@ Small Make-up Brush
 Vestige of Night
 - Curse Weaver: INT stat bonuses from level-up go into ARC instead  
 - Ultimate Art inflicts blood loss and temporarily raises Vigor  
+
 Bone-Like Stone
 - True Knowledge: FAI stat bonuses from level-up go into INT instead  
 - 
+
 ???
 - Volatile Hex: Apply a random burst of low elemental damage on Hit  
 - Elementalist: Collecting Affinity Residue raises damage negation against collected Affinity  
