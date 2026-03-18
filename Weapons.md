@@ -1,5 +1,6 @@
 ! Weapon passives are still WIP
 ! Loot distribution does not yet match in-game distribution
+[Weapon Rework 2](Weapon-Rework-2)
 
 Evergaols reward a completely random weapon  
 Sorcerer's Rise rewards random spell catalysts  
