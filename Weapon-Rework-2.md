@@ -8,11 +8,9 @@ Dropped by:
 
 Passive Ability: Assassin's Prowess
 
-+ Recover HP on Critical Hit
-
-++ Recover HP and FP on Critical Hit
-
-+++ Recover HP, FP and briefly turn Invisible on Critical Hit
+- + Recover HP on Critical Hit
+- ++ Recover HP and FP on Critical Hit
+- +++ Recover HP, FP and briefly turn Invisible on Critical Hit
 
 Scales to: DEX/FAI
 
@@ -38,11 +36,9 @@ Dropped by
 
 Passive Ability: Doll Witch's Curse
 
-+ Reduce Target's Magic Defense by ! for ! seconds on Hit
-
-++ Reduce Target's Magic Defense by ! for ! seconds on Hit
-
-+++ Reduce Target's Magic Defense by ! for ! seconds on Hit
+- + Reduce Target's Magic Defense by ! for ! seconds on Hit
+- ++ Reduce Target's Magic Defense by ! for ! seconds on Hit
+- +++ Reduce Target's Magic Defense by ! for ! seconds on Hit
 
 Scales to: INT/STR
 
@@ -56,11 +52,9 @@ Dropped by:
 
 Passive Ability: Butcher's Cut
 
-+ Recover 1 HP on Hit
-
-++ Recover 2 HP on Hit
-
-+++ Recover 4 HP on Hit
+- + Recover 1 HP on Hit
+- ++ Recover 2 HP on Hit
+- +++ Recover 4 HP on Hit
 
 Scales to: STR/FAI
 
