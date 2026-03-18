@@ -8,9 +8,9 @@ Dropped by:
 
 Passive Ability: Assassin's Prowess
 
--+ Recover HP on Critical Hit
--++ Recover HP and FP on Critical Hit
--+++ Recover HP, FP and briefly turn Invisible on Critical Hit
+\+ Recover HP on Critical Hit  
+\++ Recover HP and FP on Critical Hit  
+\+++ Recover HP, FP and briefly turn Invisible on Critical Hit  
 
 Scales to: DEX/FAI
 
