@@ -1,35 +1,36 @@
-This is not fully implemented yet.
-This does not reflect the current state of the mod.
-Expect more changes to Item distribution and reward locations.
+Revision 2 and above:
 
-Small enemies only drop runes or specific consumables (like small crabs dropping crabs, land squirts dropping poison grease etc)
-Small Rats have a 1/1000 chance to drop a Legendary Item
+# WEAPONS
+Weapons can be found within Dormant Power rewards of Evergaol and Night Bosses.
 
-Medium enemies drop Small Trishops  
-Slot 1 (50%): Common Item (80%) or Rare Item (15%) or Legendary Item (5%)  
-Slot 2 (50%): Common Item (80%) or Rare Item (15%) or Legendary Item (5%)  
-Slot 3 (50%): Common Item (80%) or Rare Item (15%) or Legendary Item (5%)  
+Every Evergaol and both Night 1 and Night 2 bosses offer you a choice between 3 weapons of Uncommon, Rare or Legendary Quality.
 
-Large Enemies drop Large Trishops  
-Slot 1 (50%): Rare Item (90%) or Legendary Item (10%)  
-Slot 2 (50%): Rare Item (90%) or Legendary Item (10%)  
-Slot 3 (50%): Rare Item (90%) or Legendary Item (10%)  
+# Passive Buffs
+## Interactibles
+Chests and Corpses reward one random passive buff when interacted with.
 
-Bosses drop Boss Reward  
-Slot 1 (100%): Rare Item  
-Slot 2 (100%): Rare Item (50%) or Boss Weapon (50%)
+[Known Issue: some do not]
+## Merchants
+Merchants may offer passives (replacement for vanilla weapon purchases)
 
-Gaols reward a random weapon or passive
+[Known Issue: some do not]
+## Enemy Defeat
+Most enemies have a small chance to drop a Dormant Power reward on defeat, offering one random passive buff.
 
-Altars, Bow and Staff Racks drop Small Item Rewards
+## Point of Interest Boss
+### Elemental Structures
+Elemental Structure Bosses give a DOrmant Power reward, offering 3 Passive Buffs of any rarity that are associated with the structure's element
+### Mineshafts
+Mineshafts drop unique Passive Buffs that only buff specific Weapon Attacks.
 
-Crates drop Consumables
+# Physics Tears
+Scarabs drop Physics Tears.
 
-Chests drop Small Item Rewards
+[Note: Physics Tears are a talisman replacement. they are not fully implemented]
 
-Treasure Chests drop Large Item Rewards
+# Consumables
+Crates drop consumable items when broken. 
 
-Sorcerer's Rises reward Large Trishop (Utility)
-
+Some enemies also drop consumable items on defeat.
 
  
