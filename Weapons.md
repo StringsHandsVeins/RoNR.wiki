@@ -1,3 +1,15 @@
+RoNR weapon changes:
+
+Weapons only drop from Evergaols, Nightbosses and Sorcerers Rises.
+Evergaol and Nightboss rewards are completely randomized, but Sorcerers Rises reward staves, sacred seals and the full moon crossbow.
+Every Weapon has a unique passive weapon ability, and a unique Sword Art (active weapon ability).
+All weapons can be of any rarity - higher rarity weapons have stronger passive abilities.
+
+!! Most weapons are not fully implemented yet !!
+!! Many enemies still drop weapons, this feature will be removed eventually !!
+---
+Old:
+
 ! Weapon passives are still WIP
 ! Loot distribution does not yet match in-game distribution
 [Weapon Rework 2](Weapon-Rework-2)
